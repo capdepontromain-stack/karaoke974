@@ -37,8 +37,8 @@ FAIT le 27/11/2026 : karaoke-ecran-ou-videoprojecteur-reunion
 FAIT le 28/11/2026 : erreurs-soiree-karaoke-reunion-eviter
 
 ## Priorité 3 : fond et inspiration
-Les 20 ségas que toute la salle reprend en chœur
-Les tubes français des années 80 et 90 incontournables en karaoké
+Les 20 ségas que toute la salle reprend en chœur (ÉCARTÉ le 29/11/2026 : doublon de l'article fixe chansons-karaoke-pei-incontournables)
+FAIT le 29/11/2026 : chansons-karaoke-annees-80-90-francais-reunion
 Les duos qui marchent à tous les coups en karaoké
 Karaoké en créole : chanter péi, du maloya au séga moderne
 Le karaoké, histoire et succès à La Réunion : des bars de Saint-Denis aux varangues
