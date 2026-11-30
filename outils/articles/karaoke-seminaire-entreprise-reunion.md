@@ -1,6 +1,7 @@
 ---
 titre: Karaoké pour un séminaire d'entreprise à La Réunion : la soirée
-description: Karaoké pour un séminaire d'entreprise à La Réunion : la soirée qui défoule après les ateliers, sans discours. Déroulé, playlist, logistique. Devis sous 24 h.
+title_seo: Karaoké pour un séminaire d'entreprise à La Réunion
+description: Karaoké pour un séminaire d'entreprise à La Réunion : la soirée qui défoule après les ateliers. Déroulé, playlist, logistique. Devis sous 24 h.
 slug: karaoke-seminaire-entreprise-reunion
 date: 2026-11-08
 image: salle-karaoke-ecrans-ambiance-rose-974.jpg
@@ -27,7 +28,7 @@ Sur 3 à 4 heures, c'est le bon rythme : assez long pour que tout le monde ait s
 
 ## Une ambiance sans discours, mais pas sans règles
 
-Un séminaire reste un événement professionnel. L'animateur le sait et tient la soirée en conséquence. Il veille à ce que personne ne soit forcé de chanter, propose des duos aux plus timides, garde le micro tournant pour qu'il ne reste pas entre les mains des trois mêmes personnes, et adapte le choix des titres au public. Si vous souhaitez un moment un peu plus organisé, il peut aussi animer une petite battle entre services, dans un esprit bon enfant.
+Un séminaire reste un événement professionnel. L'animateur le sait et tient la soirée en conséquence. Il veille à ce que personne ne soit forcé de chanter, propose des duos aux plus timides, garde le micro tournant pour qu'il ne reste pas entre les mains des trois mêmes personnes, et adapte le choix des titres au public. Si vous souhaitez un moment un peu plus organisé, il peut aussi animer une petite battle entre services, dans un esprit bon enfant. Pour bâtir le reste du programme (plénière, ateliers, hébergement), notre service dédié au [séminaire entreprise Réunion](https://seminaire974.re/) s'occupe de la journée, et le karaoké prend le relais le soir.
 
 Pour mieux comprendre ce métier, lisez notre article sur le [rôle de l'animateur karaoké](https://karaoke974.re/blog/animateur-karaoke-reunion-role/). Et si votre séminaire tombe en décembre, notre article sur la [soirée karaoké d'entreprise de fin d'année](https://karaoke974.re/blog/soiree-karaoke-entreprise-fin-annee-reunion/) donne d'autres idées.
 

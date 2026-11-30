@@ -1,5 +1,6 @@
 ---
 titre: Karaoké et SACEM à La Réunion : qui déclare, qui paie ?
+title_seo: Karaoké et SACEM à La Réunion : qui déclare, qui paie ?
 description: Karaoké et SACEM à La Réunion : fête à la maison, soirée d'entreprise, association ou bar, qui fait la déclaration ? Les repères de Karaoké 974.
 slug: karaoke-sacem-reunion-soiree-privee-publique
 date: 2026-11-24

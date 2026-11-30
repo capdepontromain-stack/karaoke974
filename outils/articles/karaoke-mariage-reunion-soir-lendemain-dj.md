@@ -1,5 +1,6 @@
 ---
 titre: Karaoké de mariage à La Réunion : le soir, le lendemain ou avec le DJ
+title_seo: Karaoké de mariage à La Réunion : soir, lendemain ou avec DJ
 description: Karaoké de mariage à La Réunion : le soir des noces, au repas du lendemain ou en relais du DJ. Déroulé, playlist, chanson des mariés. Devis sous 24 h.
 slug: karaoke-mariage-reunion-soir-lendemain-dj
 date: 2026-11-05

@@ -1,5 +1,6 @@
 ---
 titre: Combien de micros pour un karaoké réussi à La Réunion ?
+title_seo: Combien de micros pour un karaoké réussi à La Réunion ?
 description: Combien de micros pour un karaoké à La Réunion ? Solo, duos, chœurs, micro tendu au public : nos repères selon la salle et le nombre d'invités.
 slug: combien-de-micros-karaoke-reunion
 date: 2026-11-26

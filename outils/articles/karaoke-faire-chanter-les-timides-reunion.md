@@ -1,5 +1,6 @@
 ---
 titre: Faire chanter les timides au karaoké à La Réunion : nos astuces
+title_seo: Faire chanter les timides au karaoké : nos astuces (974)
 description: Comment faire chanter les timides au karaoké à La Réunion : chansons en groupe, duos, ordre de passage. Les techniques de l'animateur Karaoké 974.
 slug: karaoke-faire-chanter-les-timides-reunion
 date: 2026-11-21

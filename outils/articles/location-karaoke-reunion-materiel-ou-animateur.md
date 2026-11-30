@@ -1,5 +1,6 @@
 ---
 titre: Location karaoké à La Réunion : matériel seul ou avec animateur ?
+title_seo: Location karaoké à La Réunion : matériel seul ou animateur ?
 description: Location karaoké à La Réunion : louer le matériel seul ou choisir une formule avec animateur ? Installation, ambiance, budget : nos conseils pour choisir.
 slug: location-karaoke-reunion-materiel-ou-animateur
 date: 2026-10-29

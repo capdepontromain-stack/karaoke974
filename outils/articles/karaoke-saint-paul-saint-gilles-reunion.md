@@ -1,6 +1,7 @@
 ---
 titre: Karaoké à Saint-Paul et Saint-Gilles (974) : villas et fêtes privées
-description: Karaoké à Saint-Paul et Saint-Gilles : un animateur vient dans votre villa, au bureau ou en salle avec sono, micros et paroles. Tout compris, devis sous 24 h.
+title_seo: Karaoké Saint-Paul et Saint-Gilles : villas et fêtes privées
+description: Karaoké à Saint-Paul et Saint-Gilles : un animateur vient dans votre villa, au bureau ou en salle avec sono, micros et paroles. Devis sous 24 h.
 slug: karaoke-saint-paul-saint-gilles-reunion
 date: 2026-10-27
 image: invites-devant-la-scene-karaoke-reunion.jpg

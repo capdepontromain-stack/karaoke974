@@ -1,5 +1,6 @@
 ---
 titre: Organiser un karaoké à La Réunion : le guide complet
+title_seo: Organiser un karaoké à La Réunion : le guide complet
 description: Organiser un karaoké à La Réunion, à domicile, en entreprise ou en salle : matériel, animateur, playlist péi, voisinage, budget. Le guide de Karaoké 974.
 slug: organiser-karaoke-reunion-guide
 date: 2026-10-24

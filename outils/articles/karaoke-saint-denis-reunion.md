@@ -1,6 +1,7 @@
 ---
 titre: Karaoké à Saint-Denis (974) : organiser votre soirée sur mesure
-description: Karaoké à Saint-Denis de La Réunion : à domicile, en entreprise ou en salle, un animateur avec sono, micros et paroles. Formule tout compris, devis sous 24 h.
+title_seo: Karaoké à Saint-Denis (974) : votre soirée sur mesure
+description: Karaoké à Saint-Denis : à domicile, en entreprise ou en salle, un animateur avec sono, micros et paroles. 470 € HT tout compris, devis sous 24 h.
 slug: karaoke-saint-denis-reunion
 date: 2026-10-25
 image: public-mains-levees-soiree-karaoke-entreprise-974.jpg

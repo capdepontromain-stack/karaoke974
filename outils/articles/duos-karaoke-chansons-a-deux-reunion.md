@@ -1,5 +1,6 @@
 ---
 titre: Duos karaoké à La Réunion : les chansons à deux qui marchent
+title_seo: Duos karaoké à La Réunion : les chansons à deux qui marchent
 description: Duos karaoké à La Réunion : les chansons à deux qui font chanter toute la salle, en couple, entre collègues ou en famille. La sélection de Karaoké 974.
 slug: duos-karaoke-chansons-a-deux-reunion
 date: 2026-11-30

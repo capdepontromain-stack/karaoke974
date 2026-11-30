@@ -1,6 +1,7 @@
 ---
 titre: Soirée karaoké à La Réunion : les 7 erreurs qui gâchent la fête
-description: Soirée karaoké à La Réunion : les 7 erreurs qui gâchent la fête (son, paroles, playlist, timing, voisins) et comment les éviter. Les conseils de Karaoké 974.
+title_seo: Soirée karaoké à La Réunion : 7 erreurs qui gâchent la fête
+description: Soirée karaoké à La Réunion : les 7 erreurs qui gâchent la fête (son, paroles, playlist, timing, voisins) et comment les éviter. Devis sous 24 h.
 slug: erreurs-soiree-karaoke-reunion-eviter
 date: 2026-11-28
 image: silhouette-danse-lumieres-karaoke-soiree.jpg

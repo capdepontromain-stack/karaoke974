@@ -1,5 +1,6 @@
 ---
 titre: Karaoké pot de départ ou retraite à La Réunion : la chanson surprise
+title_seo: Karaoké pot de départ ou retraite à La Réunion : la surprise
 description: Karaoké pour un pot de départ ou un départ en retraite à La Réunion : la chanson surprise des collègues, le déroulé, la playlist. Devis sous 24 h.
 slug: karaoke-pot-de-depart-retraite-reunion
 date: 2026-11-02
@@ -12,7 +13,7 @@ alt: Micro sur pied devant un fond orange, prêt pour la chanson surprise d'un p
 
 Un pot de départ classique, c'est souvent un discours, un cadeau, puis tout le monde debout autour du buffet. Le karaoké change la donne parce qu'il donne un rôle à chacun. Les collègues ne se contentent plus d'applaudir : ils chantent pour la personne qui s'en va, et la personne qui s'en va finit, presque toujours, par prendre le micro à son tour.
 
-Pour un départ en retraite, c'est encore plus fort. Après des années dans la même maison, il y a des souvenirs et des chansons qui passaient à la radio de l'atelier : les faire revenir raconte une carrière mieux qu'un discours.
+Pour un départ en retraite, c'est encore plus fort. Après des années dans la même maison, il y a des souvenirs et des chansons qui passaient à la radio de l'atelier : les faire revenir raconte une carrière mieux qu'un discours. Pour garder une trace de ce moment, notre équipe de [production vidéo entreprise Réunion](https://productionvideo974.re/) peut filmer la chanson surprise et les discours.
 
 ## La chanson surprise : comment la préparer
 

@@ -1,5 +1,6 @@
 ---
 titre: Animateur karaoké à La Réunion : ce qu'il fait vraiment
+title_seo: Animateur karaoké à La Réunion : ce qu'il fait vraiment
 description: À quoi sert un animateur karaoké à La Réunion ? Lancer la salle, gérer les micros, faire chanter les timides : c'est lui qui fait la soirée.
 slug: animateur-karaoke-reunion-role
 date: 2026-10-24

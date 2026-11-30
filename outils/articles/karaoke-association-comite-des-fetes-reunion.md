@@ -1,5 +1,6 @@
 ---
 titre: Karaoké pour association ou comité des fêtes à La Réunion
+title_seo: Karaoké pour association ou comité des fêtes à La Réunion
 description: Karaoké pour une association ou un comité des fêtes à La Réunion : budget, salle, public de tous âges, déroulé. Formule tout compris, devis sous 24 h.
 slug: karaoke-association-comite-des-fetes-reunion
 date: 2026-11-06

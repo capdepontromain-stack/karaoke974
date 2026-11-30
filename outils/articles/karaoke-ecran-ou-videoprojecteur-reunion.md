@@ -1,6 +1,7 @@
 ---
 titre: Karaoké sur écran ou vidéoprojecteur à La Réunion : que choisir ?
-description: Karaoké sur écran ou vidéoprojecteur à La Réunion : varangue, salon, salle des fêtes, plein jour ou nuit. Nos repères pour que tout le monde lise les paroles.
+title_seo: Karaoké sur écran ou vidéoprojecteur à La Réunion ?
+description: Karaoké sur écran ou vidéoprojecteur à La Réunion : varangue, salon, salle des fêtes, jour ou nuit. Nos repères pour que tous lisent les paroles.
 slug: karaoke-ecran-ou-videoprojecteur-reunion
 date: 2026-11-27
 image: salle-karaoke-ecrans-ambiance-rose-974.jpg

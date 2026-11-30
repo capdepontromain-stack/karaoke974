@@ -1,5 +1,6 @@
 ---
 titre: Karaoké en extérieur à La Réunion : varangue, kiosque, tente et pluie
+title_seo: Karaoké en extérieur à La Réunion : varangue, kiosque, pluie
 description: Karaoké en extérieur à La Réunion : varangue, kiosque ou tente, électricité, plan B en saison des pluies. Les conseils de Karaoké 974, devis sous 24 h.
 slug: karaoke-exterieur-varangue-kiosque-pluie-reunion
 date: 2026-11-11

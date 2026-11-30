@@ -1,5 +1,6 @@
 ---
 titre: Soirée karaoké entreprise à La Réunion : le déroulé de fin d'année
+title_seo: Soirée karaoké d'entreprise à La Réunion : la fin d'année
 description: Soirée karaoké d'entreprise à La Réunion pour la fin d'année : horaires, ordre de passage, playlist, rôle de l'animateur. Le déroulé type de Karaoké 974.
 slug: soiree-karaoke-entreprise-fin-annee-reunion
 date: 2026-10-30
@@ -10,7 +11,7 @@ alt: Piste de danse sous des lumières bleues pendant une soirée karaoké d'ent
 
 ## Pourquoi le karaoké marche si bien pour une fin d'année
 
-La soirée de fin d'année, c'est le moment où l'on veut que tout le monde se mélange : la compta avec l'atelier, les nouveaux avec les anciens, la direction avec les équipes terrain. Le karaoké, lui, met tout le monde au même niveau : personne ne chante parfaitement, et c'est justement ce qui fait rire.
+La soirée de fin d'année, c'est le moment où l'on veut que tout le monde se mélange : la compta avec l'atelier, les nouveaux avec les anciens, la direction avec les équipes terrain. Le karaoké, lui, met tout le monde au même niveau : personne ne chante parfaitement, et c'est justement ce qui fait rire. Pour le reste de la soirée (traiteur, DJ, scène, photobooth), l'organisation complète d'une [soirée entreprise Réunion](https://soiree974.re/) est détaillée sur notre site dédié.
 
 À La Réunion, il y a en plus un avantage que l'on ne trouve pas partout : un séga ou un maloya bien choisi fait chanter toute la salle, y compris ceux qui juraient qu'ils ne prendraient jamais le micro. Pour comparer avec une soirée dansante classique, vous pouvez lire notre article [karaoké ou DJ pour une soirée d'entreprise](https://karaoke974.re/blog/karaoke-ou-dj-soiree-entreprise/).
 

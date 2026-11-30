@@ -1,5 +1,6 @@
 ---
 titre: Karaoké années 80 et 90 à La Réunion : les tubes français à chanter
+title_seo: Karaoké années 80 et 90 à La Réunion : les tubes à chanter
 description: Karaoké années 80 et 90 à La Réunion : les tubes de la variété française que toute la salle reprend, et où les placer dans la soirée. Conseils Karaoké 974.
 slug: chansons-karaoke-annees-80-90-francais-reunion
 date: 2026-11-29

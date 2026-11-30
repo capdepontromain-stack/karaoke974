@@ -1,5 +1,6 @@
 ---
 titre: Karaoké pour gramounes à La Réunion : repas des aînés et clubs
+title_seo: Karaoké pour gramounes à La Réunion : repas des aînés
 description: Karaoké pour un repas des aînés ou un club de gramounes à La Réunion : horaires, volume, ségas d'antan, paroles lisibles. Les conseils de Karaoké 974.
 slug: karaoke-gramounes-repas-des-aines-reunion
 date: 2026-11-23

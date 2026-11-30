@@ -1,5 +1,6 @@
 ---
 titre: Karaoké arbre de Noël d'entreprise à La Réunion : enfants et parents
+title_seo: Karaoké arbre de Noël d'entreprise à La Réunion
 description: Karaoké pour un arbre de Noël d'entreprise ou de CSE à La Réunion : chansons pour enfants, classiques de Noël, séga, déroulé. Devis sous 24 h.
 slug: karaoke-arbre-de-noel-entreprise-reunion
 date: 2026-11-03
@@ -32,7 +33,7 @@ Les duos parent et enfant restent souvent le meilleur souvenir de la journée, e
 
 ## Le déroulé type d'un arbre de Noël avec karaoké
 
-Un arbre de Noël d'entreprise dure en général une demi-journée, souvent le samedi ou le mercredi après-midi. La formule Karaoké 974 couvre 3 à 4 heures, ce qui colle bien à ce format.
+Un arbre de Noël d'entreprise dure en général une demi-journée, souvent le samedi ou le mercredi après-midi. La formule Karaoké 974 couvre 3 à 4 heures, ce qui colle bien à ce format. Pour le spectacle, le Père Noël et les cadeaux, tout le déroulé d'un [arbre de Noël entreprise Réunion](https://arbredenoel974.re/) est présenté sur notre site spécialisé.
 
 1. **Accueil des familles en musique** pendant l'installation du goûter.
 2. **Karaoké des enfants** : classiques de Noël, dessins animés, chansons à gestes.

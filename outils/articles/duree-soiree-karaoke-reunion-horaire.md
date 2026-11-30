@@ -1,5 +1,6 @@
 ---
 titre: Durée d'une soirée karaoké à La Réunion : horaires conseillés
+title_seo: Durée d'une soirée karaoké à La Réunion : les bons horaires
 description: Combien de temps dure une soirée karaoké à La Réunion et à quelle heure la commencer ? Les repères de Karaoké 974 selon l'occasion et le public.
 slug: duree-soiree-karaoke-reunion-horaire
 date: 2026-11-12

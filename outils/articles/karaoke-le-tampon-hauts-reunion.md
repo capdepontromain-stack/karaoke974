@@ -1,6 +1,7 @@
 ---
 titre: Karaoké au Tampon (974) : varangue, kiosque et salle dans les Hauts
-description: Karaoké au Tampon et dans les Hauts de La Réunion : l'animateur vient sous votre varangue, au kiosque ou en salle avec sono, micros et paroles. Devis sous 24 h.
+title_seo: Karaoké au Tampon (974) : varangue, kiosque ou salle
+description: Karaoké au Tampon et dans les Hauts : l'animateur vient sous votre varangue, au kiosque ou en salle avec sono, micros et paroles. Devis sous 24 h.
 slug: karaoke-le-tampon-hauts-reunion
 date: 2026-10-28
 image: micro-retro-ambiance-doree-karaoke-974.jpg

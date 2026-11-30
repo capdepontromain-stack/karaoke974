@@ -1,5 +1,6 @@
 ---
 titre: Karaoké anniversaire 40 ou 50 ans à La Réunion : la playlist jeunesse
+title_seo: Karaoké anniversaire 40 ou 50 ans à La Réunion : la playlist
 description: Karaoké pour un anniversaire de 40 ou 50 ans à La Réunion : la playlist des années de jeunesse, le déroulé, les surprises. Tout compris, devis sous 24 h.
 slug: karaoke-anniversaire-40-50-ans-reunion
 date: 2026-11-04

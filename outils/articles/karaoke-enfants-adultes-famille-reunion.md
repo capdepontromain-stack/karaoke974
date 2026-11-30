@@ -1,5 +1,6 @@
 ---
 titre: Karaoké en famille à La Réunion : enfants et adultes ensemble
+title_seo: Karaoké en famille à La Réunion : petits et grands ensemble
 description: Karaoké en famille à La Réunion : comment faire chanter enfants, parents et gramounes dans la même soirée. Playlist, déroulé, conseils de Karaoké 974.
 slug: karaoke-enfants-adultes-famille-reunion
 date: 2026-11-13
@@ -26,7 +27,7 @@ Chaque génération attend son tour sans s'ennuyer, parce que le rythme change t
 
 ## Les chansons qui fonctionnent avec des enfants
 
-Pour les plus jeunes, privilégiez les titres courts, aux refrains répétitifs et aux paroles simples : chansons de dessins animés, comptines modernisées, tubes de radio que les enfants entendent déjà à la maison. Le catalogue de Karaoké 974 contient des milliers de titres, dont une vraie sélection pour enfants.
+Pour les plus jeunes, privilégiez les titres courts, aux refrains répétitifs et aux paroles simples : chansons de dessins animés, comptines modernisées, tubes de radio que les enfants entendent déjà à la maison. Le catalogue de Karaoké 974 contient des milliers de titres, dont une vraie sélection pour enfants. Et si la fête est celle d'un enfant, notre service d'[animation anniversaire enfant Réunion](https://animationenfant974.re/anniversaire-enfant-reunion/) ajoute ateliers, maquillage et jeux autour du karaoké.
 
 Un conseil que nous répétons souvent : faites chanter les petits **en groupe**, jamais seuls au début. Un enfant qui se retrouve avec trois cousins autour du micro prend confiance, alors qu'un enfant seul devant toute la salle peut se refermer. Les micros sans fil aident beaucoup : on se passe le micro sans se coller à un pied de scène.
 

@@ -5,15 +5,17 @@
     "description": "Organiser un karaoké à La Réunion, à domicile, en entreprise ou en salle : matériel, animateur, playlist péi, voisinage, budget. Le guide de Karaoké 974.",
     "image": "micro-sans-fil-soiree-entreprise-karaoke-974.jpg",
     "date": "2026-10-24",
-    "mots": 947
+    "mots": 947,
+    "title_seo": "Organiser un karaoké à La Réunion : le guide complet"
   },
   {
     "slug": "karaoke-a-domicile-reunion",
     "titre": "Karaoké à domicile à La Réunion : comment ça se passe",
-    "description": "Karaoké à domicile à La Réunion : un animateur vient chez vous avec sono, micros et écran. Installation, place, voisinage, durée, prix. Devis en 24 h.",
+    "description": "Karaoké à domicile à La Réunion : un animateur vient chez vous avec sono, micros et écran. Installation, place, voisinage, durée, prix. Devis sous 24 h.",
     "image": "micro-vintage-lumieres-soiree-karaoke-reunion.jpg",
     "date": "2026-10-24",
-    "mots": 766
+    "mots": 766,
+    "title_seo": "Karaoké à domicile à La Réunion : comment ça se passe"
   },
   {
     "slug": "animateur-karaoke-reunion-role",
@@ -21,39 +23,44 @@
     "description": "À quoi sert un animateur karaoké à La Réunion ? Lancer la salle, gérer les micros, faire chanter les timides : c'est lui qui fait la soirée.",
     "image": "micro-sur-pied-projecteur-animation-karaoke.jpg",
     "date": "2026-10-24",
-    "mots": 772
+    "mots": 772,
+    "title_seo": "Animateur karaoké à La Réunion : ce qu'il fait vraiment"
   },
   {
     "slug": "karaoke-saint-denis-reunion",
     "titre": "Karaoké à Saint-Denis (974) : organiser votre soirée sur mesure",
-    "description": "Karaoké à Saint-Denis de La Réunion : à domicile, en entreprise ou en salle, un animateur avec sono, micros et paroles. Formule tout compris, devis en 24 h.",
+    "description": "Karaoké à Saint-Denis : à domicile, en entreprise ou en salle, un animateur avec sono, micros et paroles. 470 € HT tout compris, devis sous 24 h.",
     "image": "public-mains-levees-soiree-karaoke-entreprise-974.jpg",
     "date": "2026-10-25",
-    "mots": 907
+    "mots": 907,
+    "title_seo": "Karaoké à Saint-Denis (974) : votre soirée sur mesure"
   },
   {
     "slug": "karaoke-saint-pierre-reunion",
     "titre": "Karaoké à Saint-Pierre (974) : la soirée chez vous plutôt qu'en box",
-    "description": "Karaoké à Saint-Pierre de La Réunion : un animateur vient chez vous, au bureau ou en salle avec sono, micros et paroles. Tout compris, devis en 24 h.",
+    "description": "Karaoké à Saint-Pierre de La Réunion : un animateur vient chez vous, au bureau ou en salle avec sono, micros et paroles. Tout compris, devis sous 24 h.",
     "image": "micro-scene-bleue-karaoke-anniversaire-974.jpg",
     "date": "2026-10-26",
-    "mots": 1029
+    "mots": 1029,
+    "title_seo": "Karaoké à Saint-Pierre (974) : chez vous plutôt qu'en box"
   },
   {
     "slug": "karaoke-saint-paul-saint-gilles-reunion",
     "titre": "Karaoké à Saint-Paul et Saint-Gilles (974) : villas et fêtes privées",
-    "description": "Karaoké à Saint-Paul et Saint-Gilles : un animateur vient dans votre villa, au bureau ou en salle avec sono, micros et paroles. Tout compris, devis en 24 h.",
+    "description": "Karaoké à Saint-Paul et Saint-Gilles : un animateur vient dans votre villa, au bureau ou en salle avec sono, micros et paroles. Devis sous 24 h.",
     "image": "invites-devant-la-scene-karaoke-reunion.jpg",
     "date": "2026-10-27",
-    "mots": 987
+    "mots": 987,
+    "title_seo": "Karaoké Saint-Paul et Saint-Gilles : villas et fêtes privées"
   },
   {
     "slug": "karaoke-le-tampon-hauts-reunion",
     "titre": "Karaoké au Tampon (974) : varangue, kiosque et salle dans les Hauts",
-    "description": "Karaoké au Tampon et dans les Hauts de La Réunion : l'animateur vient sous votre varangue, au kiosque ou en salle avec sono, micros et paroles. Devis en 24 h.",
+    "description": "Karaoké au Tampon et dans les Hauts : l'animateur vient sous votre varangue, au kiosque ou en salle avec sono, micros et paroles. Devis sous 24 h.",
     "image": "micro-retro-ambiance-doree-karaoke-974.jpg",
     "date": "2026-10-28",
-    "mots": 986
+    "mots": 986,
+    "title_seo": "Karaoké au Tampon (974) : varangue, kiosque ou salle"
   },
   {
     "slug": "location-karaoke-reunion-materiel-ou-animateur",
@@ -61,7 +68,8 @@
     "description": "Location karaoké à La Réunion : louer le matériel seul ou choisir une formule avec animateur ? Installation, ambiance, budget : nos conseils pour choisir.",
     "image": "jeux-de-lumiere-sono-karaoke-reunion.jpg",
     "date": "2026-10-29",
-    "mots": 1104
+    "mots": 1104,
+    "title_seo": "Location karaoké à La Réunion : matériel seul ou animateur ?"
   },
   {
     "slug": "soiree-karaoke-entreprise-fin-annee-reunion",
@@ -69,87 +77,98 @@
     "description": "Soirée karaoké d'entreprise à La Réunion pour la fin d'année : horaires, ordre de passage, playlist, rôle de l'animateur. Le déroulé type de Karaoké 974.",
     "image": "dancefloor-lumieres-bleues-soiree-karaoke-974.jpg",
     "date": "2026-10-30",
-    "mots": 910
+    "mots": 910,
+    "title_seo": "Soirée karaoké d'entreprise à La Réunion : la fin d'année"
   },
   {
     "slug": "karaoke-pot-de-depart-retraite-reunion",
     "titre": "Karaoké pot de départ ou retraite à La Réunion : la chanson surprise",
-    "description": "Karaoké pour un pot de départ ou un départ en retraite à La Réunion : la chanson surprise des collègues, le déroulé, la playlist. Devis en 24 h.",
+    "description": "Karaoké pour un pot de départ ou un départ en retraite à La Réunion : la chanson surprise des collègues, le déroulé, la playlist. Devis sous 24 h.",
     "image": "micro-pied-fond-orange-soiree-karaoke.jpg",
     "date": "2026-11-02",
-    "mots": 906
+    "mots": 906,
+    "title_seo": "Karaoké pot de départ ou retraite à La Réunion : la surprise"
   },
   {
     "slug": "karaoke-arbre-de-noel-entreprise-reunion",
     "titre": "Karaoké arbre de Noël d'entreprise à La Réunion : enfants et parents",
-    "description": "Karaoké pour un arbre de Noël d'entreprise ou de CSE à La Réunion : chansons pour enfants, classiques de Noël, séga, déroulé. Devis en 24 h.",
+    "description": "Karaoké pour un arbre de Noël d'entreprise ou de CSE à La Réunion : chansons pour enfants, classiques de Noël, séga, déroulé. Devis sous 24 h.",
     "image": "micro-karaoke-salle-de-fete-reunion.jpg",
     "date": "2026-11-03",
-    "mots": 1038
+    "mots": 1038,
+    "title_seo": "Karaoké arbre de Noël d'entreprise à La Réunion"
   },
   {
     "slug": "karaoke-anniversaire-40-50-ans-reunion",
     "titre": "Karaoké anniversaire 40 ou 50 ans à La Réunion : la playlist jeunesse",
-    "description": "Karaoké pour un anniversaire de 40 ou 50 ans à La Réunion : la playlist des années de jeunesse, le déroulé, les surprises. Tout compris, devis en 24 h.",
+    "description": "Karaoké pour un anniversaire de 40 ou 50 ans à La Réunion : la playlist des années de jeunesse, le déroulé, les surprises. Tout compris, devis sous 24 h.",
     "image": "micro-vintage-violet-karaoke-974.jpg",
     "date": "2026-11-04",
-    "mots": 996
+    "mots": 996,
+    "title_seo": "Karaoké anniversaire 40 ou 50 ans à La Réunion : la playlist"
   },
   {
     "slug": "karaoke-mariage-reunion-soir-lendemain-dj",
     "titre": "Karaoké de mariage à La Réunion : le soir, le lendemain ou avec le DJ",
-    "description": "Karaoké de mariage à La Réunion : le soir des noces, au repas du lendemain ou en relais du DJ. Déroulé, playlist, chanson des mariés. Devis en 24 h.",
+    "description": "Karaoké de mariage à La Réunion : le soir des noces, au repas du lendemain ou en relais du DJ. Déroulé, playlist, chanson des mariés. Devis sous 24 h.",
     "image": "micro-chrome-fond-bleu-karaoke-mariage-reunion.jpg",
     "date": "2026-11-05",
-    "mots": 900
+    "mots": 900,
+    "title_seo": "Karaoké de mariage à La Réunion : soir, lendemain ou avec DJ"
   },
   {
     "slug": "karaoke-association-comite-des-fetes-reunion",
     "titre": "Karaoké pour association ou comité des fêtes à La Réunion",
-    "description": "Karaoké pour une association ou un comité des fêtes à La Réunion : budget, salle, public de tous âges, déroulé. Formule tout compris, devis en 24 h.",
+    "description": "Karaoké pour une association ou un comité des fêtes à La Réunion : budget, salle, public de tous âges, déroulé. Formule tout compris, devis sous 24 h.",
     "image": "silhouette-danse-lumieres-karaoke-soiree.jpg",
     "date": "2026-11-06",
-    "mots": 917
+    "mots": 917,
+    "title_seo": "Karaoké pour association ou comité des fêtes à La Réunion"
   },
   {
     "slug": "karaoke-bar-restaurant-reunion",
     "titre": "Karaoké dans un bar ou un restaurant à La Réunion : la soirée du jeudi",
-    "description": "Karaoké pour un bar ou un restaurant à La Réunion : une soirée régulière qui remplit un jeudi, avec animateur, sono, micros et paroles. Devis en 24 h.",
+    "description": "Karaoké pour un bar ou un restaurant à La Réunion : une soirée régulière qui remplit un jeudi, avec animateur, sono, micros et paroles. Devis sous 24 h.",
     "image": "bar-neon-karaoke-prive-ambiance-974.jpg",
     "date": "2026-11-07",
-    "mots": 898
+    "mots": 898,
+    "title_seo": "Karaoké bar ou restaurant à La Réunion : la soirée du jeudi"
   },
   {
     "slug": "karaoke-seminaire-entreprise-reunion",
     "titre": "Karaoké pour un séminaire d'entreprise à La Réunion : la soirée",
-    "description": "Karaoké pour un séminaire d'entreprise à La Réunion : la soirée qui défoule après les ateliers, sans discours. Déroulé, playlist, logistique. Devis en 24 h.",
+    "description": "Karaoké pour un séminaire d'entreprise à La Réunion : la soirée qui défoule après les ateliers. Déroulé, playlist, logistique. Devis sous 24 h.",
     "image": "salle-karaoke-ecrans-ambiance-rose-974.jpg",
     "date": "2026-11-08",
-    "mots": 963
+    "mots": 963,
+    "title_seo": "Karaoké pour un séminaire d'entreprise à La Réunion"
   },
   {
     "slug": "karaoke-team-building-battle-reunion",
     "titre": "Karaoké team building à La Réunion : la battle des services avec jury",
-    "description": "Karaoké pour un team building à La Réunion : la battle des services avec jury, équipes, manches et barème. Le déroulé de Karaoké 974, devis en 24 h.",
+    "description": "Karaoké pour un team building à La Réunion : la battle des services avec jury, équipes, manches et barème. Le déroulé de Karaoké 974, devis sous 24 h.",
     "image": "enseigne-karaoke-neon-soiree-reunion-974.jpg",
     "date": "2026-11-09",
-    "mots": 1021
+    "mots": 1021,
+    "title_seo": "Karaoké team building à La Réunion : la battle des services"
   },
   {
     "slug": "karaoke-voisinage-volume-heure-fin-reunion",
     "titre": "Karaoké et voisinage à La Réunion : volume, heure de fin, lotissement",
-    "description": "Karaoké à domicile et voisins à La Réunion : régler le volume, choisir l'heure de fin, prévenir le lotissement. Les conseils de Karaoké 974, devis en 24 h.",
+    "description": "Karaoké à domicile et voisins à La Réunion : régler le volume, choisir l'heure de fin, prévenir le lotissement. Nos conseils, devis sous 24 h.",
     "image": "neon-karaoke-vertical-nuit-974.jpg",
     "date": "2026-11-10",
-    "mots": 905
+    "mots": 905,
+    "title_seo": "Karaoké et voisinage à La Réunion : volume et heure de fin"
   },
   {
     "slug": "karaoke-exterieur-varangue-kiosque-pluie-reunion",
     "titre": "Karaoké en extérieur à La Réunion : varangue, kiosque, tente et pluie",
-    "description": "Karaoké en extérieur à La Réunion : varangue, kiosque ou tente, électricité, plan B en saison des pluies. Les conseils de Karaoké 974, devis en 24 h.",
+    "description": "Karaoké en extérieur à La Réunion : varangue, kiosque ou tente, électricité, plan B en saison des pluies. Les conseils de Karaoké 974, devis sous 24 h.",
     "image": "invites-devant-la-scene-karaoke-reunion.jpg",
     "date": "2026-11-11",
-    "mots": 942
+    "mots": 942,
+    "title_seo": "Karaoké en extérieur à La Réunion : varangue, kiosque, pluie"
   },
   {
     "slug": "duree-soiree-karaoke-reunion-horaire",
@@ -157,7 +176,8 @@
     "description": "Combien de temps dure une soirée karaoké à La Réunion et à quelle heure la commencer ? Les repères de Karaoké 974 selon l'occasion et le public.",
     "image": "micro-vintage-violet-karaoke-974.jpg",
     "date": "2026-11-12",
-    "mots": 752
+    "mots": 752,
+    "title_seo": "Durée d'une soirée karaoké à La Réunion : les bons horaires"
   },
   {
     "slug": "karaoke-enfants-adultes-famille-reunion",
@@ -165,7 +185,8 @@
     "description": "Karaoké en famille à La Réunion : comment faire chanter enfants, parents et gramounes dans la même soirée. Playlist, déroulé, conseils de Karaoké 974.",
     "image": "invites-devant-la-scene-karaoke-reunion.jpg",
     "date": "2026-11-13",
-    "mots": 884
+    "mots": 884,
+    "title_seo": "Karaoké en famille à La Réunion : petits et grands ensemble"
   },
   {
     "slug": "karaoke-faire-chanter-les-timides-reunion",
@@ -173,7 +194,8 @@
     "description": "Comment faire chanter les timides au karaoké à La Réunion : chansons en groupe, duos, ordre de passage. Les techniques de l'animateur Karaoké 974.",
     "image": "micro-sans-fil-soiree-entreprise-karaoke-974.jpg",
     "date": "2026-11-21",
-    "mots": 823
+    "mots": 823,
+    "title_seo": "Faire chanter les timides au karaoké : nos astuces (974)"
   },
   {
     "slug": "karaoke-gramounes-repas-des-aines-reunion",
@@ -181,7 +203,8 @@
     "description": "Karaoké pour un repas des aînés ou un club de gramounes à La Réunion : horaires, volume, ségas d'antan, paroles lisibles. Les conseils de Karaoké 974.",
     "image": "micro-retro-ambiance-doree-karaoke-974.jpg",
     "date": "2026-11-23",
-    "mots": 956
+    "mots": 956,
+    "title_seo": "Karaoké pour gramounes à La Réunion : repas des aînés"
   },
   {
     "slug": "karaoke-sacem-reunion-soiree-privee-publique",
@@ -189,15 +212,17 @@
     "description": "Karaoké et SACEM à La Réunion : fête à la maison, soirée d'entreprise, association ou bar, qui fait la déclaration ? Les repères de Karaoké 974.",
     "image": "jeux-de-lumiere-sono-karaoke-reunion.jpg",
     "date": "2026-11-24",
-    "mots": 993
+    "mots": 993,
+    "title_seo": "Karaoké et SACEM à La Réunion : qui déclare, qui paie ?"
   },
   {
     "slug": "karaoke-ou-blind-test-reunion-choisir",
     "titre": "Karaoké ou blind test à La Réunion : lequel choisir selon le public",
-    "description": "Karaoké ou blind test à La Réunion ? Famille, collègues, gramounes, enfants : comment choisir selon votre public, ou combiner les deux. Conseils Karaoké 974.",
+    "description": "Karaoké ou blind test à La Réunion ? Famille, collègues, gramounes, enfants : choisir selon votre public, ou combiner les deux. Devis sous 24 h.",
     "image": "public-mains-levees-soiree-karaoke-entreprise-974.jpg",
     "date": "2026-11-25",
-    "mots": 975
+    "mots": 975,
+    "title_seo": "Karaoké ou blind test à La Réunion : lequel choisir ?"
   },
   {
     "slug": "combien-de-micros-karaoke-reunion",
@@ -205,23 +230,26 @@
     "description": "Combien de micros pour un karaoké à La Réunion ? Solo, duos, chœurs, micro tendu au public : nos repères selon la salle et le nombre d'invités.",
     "image": "micro-karaoke-salle-de-fete-reunion.jpg",
     "date": "2026-11-26",
-    "mots": 976
+    "mots": 976,
+    "title_seo": "Combien de micros pour un karaoké réussi à La Réunion ?"
   },
   {
     "slug": "karaoke-ecran-ou-videoprojecteur-reunion",
     "titre": "Karaoké sur écran ou vidéoprojecteur à La Réunion : que choisir ?",
-    "description": "Karaoké sur écran ou vidéoprojecteur à La Réunion : varangue, salon, salle des fêtes, plein jour ou nuit. Nos repères pour que tout le monde lise les paroles.",
+    "description": "Karaoké sur écran ou vidéoprojecteur à La Réunion : varangue, salon, salle des fêtes, jour ou nuit. Nos repères pour que tous lisent les paroles.",
     "image": "salle-karaoke-ecrans-ambiance-rose-974.jpg",
     "date": "2026-11-27",
-    "mots": 894
+    "mots": 894,
+    "title_seo": "Karaoké sur écran ou vidéoprojecteur à La Réunion ?"
   },
   {
     "slug": "erreurs-soiree-karaoke-reunion-eviter",
     "titre": "Soirée karaoké à La Réunion : les 7 erreurs qui gâchent la fête",
-    "description": "Soirée karaoké à La Réunion : les 7 erreurs qui gâchent la fête (son, paroles, playlist, timing, voisins) et comment les éviter. Les conseils de Karaoké 974.",
+    "description": "Soirée karaoké à La Réunion : les 7 erreurs qui gâchent la fête (son, paroles, playlist, timing, voisins) et comment les éviter. Devis sous 24 h.",
     "image": "silhouette-danse-lumieres-karaoke-soiree.jpg",
     "date": "2026-11-28",
-    "mots": 909
+    "mots": 909,
+    "title_seo": "Soirée karaoké à La Réunion : 7 erreurs qui gâchent la fête"
   },
   {
     "slug": "chansons-karaoke-annees-80-90-francais-reunion",
@@ -229,7 +257,8 @@
     "description": "Karaoké années 80 et 90 à La Réunion : les tubes de la variété française que toute la salle reprend, et où les placer dans la soirée. Conseils Karaoké 974.",
     "image": "micro-vintage-lumieres-soiree-karaoke-reunion.jpg",
     "date": "2026-11-29",
-    "mots": 935
+    "mots": 935,
+    "title_seo": "Karaoké années 80 et 90 à La Réunion : les tubes à chanter"
   },
   {
     "slug": "duos-karaoke-chansons-a-deux-reunion",
@@ -237,6 +266,7 @@
     "description": "Duos karaoké à La Réunion : les chansons à deux qui font chanter toute la salle, en couple, entre collègues ou en famille. La sélection de Karaoké 974.",
     "image": "micro-pied-fond-orange-soiree-karaoke.jpg",
     "date": "2026-11-30",
-    "mots": 982
+    "mots": 982,
+    "title_seo": "Duos karaoké à La Réunion : les chansons à deux qui marchent"
   }
 ]

@@ -1,5 +1,6 @@
 ---
 titre: Karaoké à domicile à La Réunion : comment ça se passe
+title_seo: Karaoké à domicile à La Réunion : comment ça se passe
 description: Karaoké à domicile à La Réunion : un animateur vient chez vous avec sono, micros et écran. Installation, place, voisinage, durée, prix. Devis sous 24 h.
 slug: karaoke-a-domicile-reunion
 date: 2026-10-24

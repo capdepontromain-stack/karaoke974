@@ -1,6 +1,7 @@
 ---
 titre: Karaoké ou blind test à La Réunion : lequel choisir selon le public
-description: Karaoké ou blind test à La Réunion ? Famille, collègues, gramounes, enfants : comment choisir selon votre public, ou combiner les deux. Conseils Karaoké 974.
+title_seo: Karaoké ou blind test à La Réunion : lequel choisir ?
+description: Karaoké ou blind test à La Réunion ? Famille, collègues, gramounes, enfants : choisir selon votre public, ou combiner les deux. Devis sous 24 h.
 slug: karaoke-ou-blind-test-reunion-choisir
 date: 2026-11-25
 image: public-mains-levees-soiree-karaoke-entreprise-974.jpg

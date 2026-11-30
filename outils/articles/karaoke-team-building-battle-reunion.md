@@ -1,5 +1,6 @@
 ---
 titre: Karaoké team building à La Réunion : la battle des services avec jury
+title_seo: Karaoké team building à La Réunion : la battle des services
 description: Karaoké pour un team building à La Réunion : la battle des services avec jury, équipes, manches et barème. Le déroulé de Karaoké 974, devis sous 24 h.
 slug: karaoke-team-building-battle-reunion
 date: 2026-11-09
@@ -16,7 +17,7 @@ C'est exactement ce qu'on attend d'un team building : un objectif partagé, un p
 
 ## Constituer les équipes et choisir le jury
 
-Deux options marchent bien. La première : une équipe par service (l'accueil contre la compta, l'atelier contre les bureaux). Elle crée une rivalité amicale tout de suite. La seconde : des équipes mélangées, tirées au sort par l'animateur au début de la soirée. Elle est idéale quand l'objectif est de faire se rencontrer des gens qui ne travaillent jamais ensemble.
+Deux options marchent bien. La première : une équipe par service (l'accueil contre la compta, l'atelier contre les bureaux). Elle crée une rivalité amicale tout de suite. La seconde : des équipes mélangées, tirées au sort par l'animateur au début de la soirée. Elle est idéale quand l'objectif est de faire se rencontrer des gens qui ne travaillent jamais ensemble. Si la battle doit s'inscrire dans une vraie journée de cohésion, avec des épreuves en extérieur le matin, voyez notre offre de [team building Réunion](https://teambuilding974.re/) : le karaoké en devient la finale.
 
 Le jury, lui, peut être composé de deux ou trois personnes : la direction, un représentant du CSE, ou un invité surprise. Certaines entreprises préfèrent un vote du public avec les applaudissements, mesurés à l'oreille par l'animateur. Ce qui compte, c'est que le jury joue le jeu avec humour : des commentaires bienveillants, des notes un peu exagérées, quelques bonus inventés sur le moment.
 

@@ -1,5 +1,6 @@
 ---
 titre: Karaoké à Saint-Pierre (974) : la soirée chez vous plutôt qu'en box
+title_seo: Karaoké à Saint-Pierre (974) : chez vous plutôt qu'en box
 description: Karaoké à Saint-Pierre de La Réunion : un animateur vient chez vous, au bureau ou en salle avec sono, micros et paroles. Tout compris, devis sous 24 h.
 slug: karaoke-saint-pierre-reunion
 date: 2026-10-26

@@ -12,7 +12,8 @@ Usage (depuis la racine du dépôt ~/site-karaoke) :
 Format du .md (en-tête puis corps) :
 ---
 titre: Organiser un karaoké à La Réunion : le guide complet
-description: meta description, 158 caractères maximum
+title_seo: (facultatif, 60 caractères max) texte de la balise <title> si le titre dépasse 60 caractères
+description: meta description, 155 caractères maximum
 slug: organiser-karaoke-reunion-guide
 date: 2026-10-24
 image: micro-sans-fil-soiree-entreprise-karaoke-974.jpg   (fichier existant dans /images/)
@@ -22,7 +23,7 @@ Corps en Markdown simple : ## titres, ### sous-titres, paragraphes, listes « - 
 Le premier paragraphe commence par « **En bref.** » : il devient l'encadré repris par Google et les IA.
 Une section « ## Questions fréquentes » avec des paragraphes « **Question ?** Réponse. » produit un schéma FAQPage.
 
-Règles vérifiées avant écriture : pas de tiret cadratin ni demi-cadratin, meta <= 158, titre <= 70, slug unique,
+Règles vérifiées avant écriture : pas de tiret cadratin ni demi-cadratin, meta <= 155, titre <= 70, title_seo (ou titre) <= 60, slug unique,
 image existante, « En bref. » en tête, aucun montant en euros autre que 470 € HT / 509,95 € TTC (prix public autorisé, décision Romain 30/11/2026).
 """
 import json, re, sys, subprocess, datetime, os, time, urllib.request
@@ -99,7 +100,8 @@ def verifier(meta, corps, registre, slug_existant_ok=False):
     tout = meta.get('titre','') + meta.get('description','') + corps
     if '—' in tout or '–' in tout: erreurs.append('tiret cadratin ou demi-cadratin présent')
     if len(meta.get('titre','')) > 70: erreurs.append('titre > 70 caractères (%d)' % len(meta['titre']))
-    if len(meta.get('description','')) > 158: erreurs.append('description > 158 caractères (%d)' % len(meta['description']))
+    if len(meta.get('title_seo') or meta.get('titre','')) > 60: erreurs.append('balise title > 60 caractères : ajouter « title_seo: » (60 max, requête au début) dans l\'en-tête')
+    if len(meta.get('description','')) > 155: erreurs.append('description > 155 caractères (%d)' % len(meta['description']))
     for k in ('titre','description','slug','date','image','alt'):
         if not meta.get(k): erreurs.append('champ manquant : ' + k)
     if meta.get('slug') and not re.fullmatch(r'[a-z0-9-]+', meta['slug']): erreurs.append('slug invalide')
@@ -129,7 +131,11 @@ def generer_article(meta, corps):
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Karaoké 974","item":G.DOM+"/"},{"@type":"ListItem","position":2,"name":"Blog","item":G.DOM+"/blog/"},{"@type":"ListItem","position":3,"name":t,"item":G.DOM+"/blog/"+slug+"/"}]}]
     if faq:
         ld.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faq]})
-    G.page('blog/' + slug, t + ' | Karaoké 974', d, body, pre, og_img=img, jsonld=ld, preload=img)
+    # Balise <title> : « title_seo » du front matter si présent (<= 60 car.), sinon le titre ;
+    # le suffixe « | Karaoké 974 » n'est ajouté que si le total reste <= 60 caractères (règle du 30/11/2026).
+    tt = meta.get('title_seo') or t
+    if len(tt + ' | Karaoké 974') <= 60: tt += ' | Karaoké 974'
+    G.page('blog/' + slug, tt, d, body, pre, og_img=img, jsonld=ld, preload=img)
     return mots
 
 def tous_articles(registre):
@@ -144,7 +150,7 @@ def regenerer_blog_index(registre):
     cards = ''.join(f'<article class="card pic reveal">{G.IMG(a["image"], a["titre"], pre)}<div class="tx"><p class="fil">{date_fr(a["date"])}</p><h3><a href="{pre}blog/{a["slug"]}/" style="color:#fff">{escape(a["titre"])}</a></h3><p>{escape(a["description"])}</p><a class="more" href="{pre}blog/{a["slug"]}/">Lire →</a></div></article>' for a in arts)
     body = f'''<section class="hero-int"><div class="wrap in"><p class="fil"><a href="{pre}./">Karaoké 974</a> › Blog</p><h1>Le blog du <span>karaoké péi</span></h1><p class="lead">Organiser un karaoké à La Réunion, à domicile ou en entreprise : prix, playlists, animateur, matériel. Les conseils de Pull Up Événements, {len(arts)} articles.</p></div></section>
 <section><div class="wrap"><div class="blog-list">{cards}</div></div></section>{G.devis_block(pre)}{G.eco_block(pre)}'''
-    G.page('blog', 'Blog karaoké La Réunion : conseils, prix, playlists | Karaoké 974', 'Conseils pour organiser une soirée karaoké à La Réunion : budget, karaoké à domicile, animateur, karaoké ou DJ, chansons péi. Par Pull Up Événements.', body, pre)
+    G.page('blog', 'Blog karaoké La Réunion : conseils, prix, playlists', 'Conseils pour organiser une soirée karaoké à La Réunion : budget, karaoké à domicile, animateur, karaoké ou DJ, chansons péi. Par Pull Up Événements.', body, pre)
 
 def regenerer_sitemap_llms(registre):
     arts = tous_articles(registre)

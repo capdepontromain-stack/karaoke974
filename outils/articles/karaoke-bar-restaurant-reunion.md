@@ -1,5 +1,6 @@
 ---
 titre: Karaoké dans un bar ou un restaurant à La Réunion : la soirée du jeudi
+title_seo: Karaoké bar ou restaurant à La Réunion : la soirée du jeudi
 description: Karaoké pour un bar ou un restaurant à La Réunion : une soirée régulière qui remplit un jeudi, avec animateur, sono, micros et paroles. Devis sous 24 h.
 slug: karaoke-bar-restaurant-reunion
 date: 2026-11-07

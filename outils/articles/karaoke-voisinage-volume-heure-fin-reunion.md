@@ -1,6 +1,7 @@
 ---
 titre: Karaoké et voisinage à La Réunion : volume, heure de fin, lotissement
-description: Karaoké à domicile et voisins à La Réunion : régler le volume, choisir l'heure de fin, prévenir le lotissement. Les conseils de Karaoké 974, devis sous 24 h.
+title_seo: Karaoké et voisinage à La Réunion : volume et heure de fin
+description: Karaoké à domicile et voisins à La Réunion : régler le volume, choisir l'heure de fin, prévenir le lotissement. Nos conseils, devis sous 24 h.
 slug: karaoke-voisinage-volume-heure-fin-reunion
 date: 2026-11-10
 image: neon-karaoke-vertical-nuit-974.jpg
