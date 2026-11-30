@@ -16,7 +16,7 @@ Chez nous, à La Réunion, c'est encore plus vrai : un séga ou un maloya lancé
 
 ## Le budget : un prix fixe, facile à présenter au bureau
 
-Le point qui bloque souvent une association, c'est le budget. Avec Karaoké 974, la formule est tout compris : 470 € HT, soit 509,95 € TTC, pour 3 à 4 heures d'animation avec l'animateur, la sono, les micros, l'affichage des paroles, les lumières, l'installation et le démontage, partout sur l'île.
+Le point qui bloque souvent une association, c'est le budget. Avec Karaoké 974, la formule se chiffre tout compris sur devis sous 24 h, pour 3 à 4 heures d'animation avec l'animateur, la sono, les micros, l'affichage des paroles, les lumières, l'installation et le démontage, partout sur l'île.
 
 Ce prix fixe a un avantage pratique : vous pouvez le présenter tel quel au trésorier, l'inscrire dans le budget prévisionnel de la fête ou le joindre à une demande d'aide auprès de votre commune. Nous envoyons un devis clair sous 24 h, au nom de l'association, avec les montants HT, TVA et TTC.
 

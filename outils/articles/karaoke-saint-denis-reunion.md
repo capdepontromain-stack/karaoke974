@@ -6,7 +6,7 @@ date: 2026-10-25
 image: public-mains-levees-soiree-karaoke-entreprise-974.jpg
 alt: Public les mains levées pendant une soirée karaoké d'entreprise à Saint-Denis
 ---
-**En bref.** Pour un karaoké à Saint-Denis, vous avez trois options : le bar ou la box où l'on partage la scène avec d'autres clients, la location de matériel seul que vous installez vous-même, ou un animateur qui vient chez vous, au bureau ou dans la salle de votre choix avec tout l'équipement. Karaoké 974, le service karaoké de Pull Up Événements, se déplace dans tous les quartiers du chef-lieu, du Barachois au Brûlé, avec la sonorisation, les micros sans fil, l'affichage des paroles et les lumières. La formule complète est à 470 € HT tout compris, pour 3 à 4 heures d'animation.
+**En bref.** Pour un karaoké à Saint-Denis, vous avez trois options : le bar ou la box où l'on partage la scène avec d'autres clients, la location de matériel seul que vous installez vous-même, ou un animateur qui vient chez vous, au bureau ou dans la salle de votre choix avec tout l'équipement. Karaoké 974, le service karaoké de Pull Up Événements, se déplace dans tous les quartiers du chef-lieu, du Barachois au Brûlé, avec la sonorisation, les micros sans fil, l'affichage des paroles et les lumières. La formule complète se chiffre tout compris sur devis sous 24 h, pour 3 à 4 heures d'animation.
 
 ## Bar, box ou soirée privée : ce qui change à Saint-Denis
 
@@ -40,7 +40,7 @@ De novembre à avril, la saison des pluies apporte des averses parfois brutales 
 
 ## Ce que comprend la formule Karaoké 974
 
-Pour 470 € HT tout compris, soit 509,95 € TTC, vous avez un animateur karaoké professionnel, la sonorisation, les micros sans fil, des milliers de titres, l'affichage des paroles, les lumières d'ambiance, l'installation et le démontage, pour 3 à 4 heures d'animation.
+Pour un tarif tout compris, chiffré sur devis sous 24 h, vous avez un animateur karaoké professionnel, la sonorisation, les micros sans fil, des milliers de titres, l'affichage des paroles, les lumières d'ambiance, l'installation et le démontage, pour 3 à 4 heures d'animation.
 
 Karaoké 974 est porté par Pull Up Événements, marque créée en 2017, société depuis 2022, avec plus de 1 000 événements organisés à La Réunion et une note de 4,9/5 sur Google. Pour réserver ou poser une question, appelez Ketsia au 06 93 49 19 02 : vous recevez votre devis sous 24 h.
 

@@ -6,7 +6,7 @@ date: 2026-10-24
 image: micro-sur-pied-projecteur-animation-karaoke.jpg
 alt: Micro sur pied sous un projecteur, prêt pour l'animateur karaoké
 ---
-**En bref.** Un animateur karaoké ne se contente pas d'appuyer sur « lecture ». Il ouvre la soirée sur un titre que tout le monde connaît, repère les volontaires, compose des duos, tire les tables au sort, ménage les timides, gère les enchaînements et relance l'énergie quand elle baisse. C'est lui qui fait la différence entre un karaoké qui dure vingt minutes et une soirée de quatre heures. À La Réunion, Karaoké 974 fournit l'animateur avec la sonorisation, les micros et le catalogue de titres, pour 470 € HT tout compris. Ketsia prend les réservations au 06 93 49 19 02.
+**En bref.** Un animateur karaoké ne se contente pas d'appuyer sur « lecture ». Il ouvre la soirée sur un titre que tout le monde connaît, repère les volontaires, compose des duos, tire les tables au sort, ménage les timides, gère les enchaînements et relance l'énergie quand elle baisse. C'est lui qui fait la différence entre un karaoké qui dure vingt minutes et une soirée de quatre heures. À La Réunion, Karaoké 974 fournit l'animateur avec la sonorisation, les micros et le catalogue de titres, pour un tarif tout compris, chiffré sur devis sous 24 h. Ketsia prend les réservations au 06 93 49 19 02. Notre [animation karaoké à La Réunion](https://karaoke974.re/) part toujours de ce rôle d'animateur.
 
 ## Le karaoké sans animateur : vingt minutes et puis plus rien
 
@@ -30,7 +30,7 @@ C'est pour cela que nous avons choisi un animateur dédié au karaoké, et non u
 
 ## Animateur seul ou formule complète ?
 
-À La Réunion, on trouve des animateurs indépendants qui viennent avec leur matériel, à des prix qui démarrent autour de 300 euros mais rarement affichés, et sans solution de remplacement en cas d'empêchement. Karaoké 974 est le service karaoké de [Pull Up Événements](https://pullup.re/), agence événementielle de l'île notée 4,9/5 sur Google : vous avez un devis clair, une facture, un interlocuteur unique, un remplaçant si l'animateur est indisponible, et la possibilité d'ajouter un DJ, des hôtesses ou un photobooth sur le même devis. La formule complète est à 470 € HT tout compris pour 3 à 4 heures, soit 509,95 € TTC.
+À La Réunion, on trouve des animateurs indépendants qui viennent avec leur matériel, à des prix qui démarrent autour de 300 euros mais rarement affichés, et sans solution de remplacement en cas d'empêchement. Karaoké 974 est le service karaoké de [Pull Up Événements](https://pullup.re/), agence événementielle de l'île notée 4,9/5 sur Google : vous avez un devis clair, une facture, un interlocuteur unique, un remplaçant si l'animateur est indisponible, et la possibilité d'ajouter un DJ, des hôtesses ou un photobooth sur le même devis. La formule complète se chiffre tout compris sur devis sous 24 h pour 3 à 4 heures.
 
 ## Où intervient notre animateur
 

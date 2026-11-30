@@ -6,7 +6,7 @@ date: 2026-10-28
 image: micro-retro-ambiance-doree-karaoke-974.jpg
 alt: Micro rétro sous une lumière dorée pour une soirée karaoké au Tampon, dans les Hauts de La Réunion
 ---
-**En bref.** Au Tampon et dans les Hauts du Sud, le karaoké se fait sous la varangue familiale, dans un kiosque de quartier ou dans une salle louée pour l'occasion. Avec Karaoké 974, le service karaoké de Pull Up Événements, l'animateur arrive avec la sonorisation, les micros sans fil, l'affichage des paroles et les lumières, installe tout et démonte à la fin. Le Tampon, c'est chez nous : notre agence y est installée, donc les trajets sont courts, du centre-ville à la Plaine des Cafres. La formule complète est à 470 € HT tout compris, pour 3 à 4 heures d'animation.
+**En bref.** Au Tampon et dans les Hauts du Sud, le karaoké se fait sous la varangue familiale, dans un kiosque de quartier ou dans une salle louée pour l'occasion. Avec Karaoké 974, le service karaoké de Pull Up Événements, l'animateur arrive avec la sonorisation, les micros sans fil, l'affichage des paroles et les lumières, installe tout et démonte à la fin. Le Tampon, c'est chez nous : notre agence y est installée, donc les trajets sont courts, du centre-ville à la Plaine des Cafres. La formule complète se chiffre tout compris sur devis sous 24 h, pour 3 à 4 heures d'animation.
 
 ## Le Tampon, notre commune
 
@@ -39,7 +39,7 @@ Nous installons le karaoké dans vos locaux, dans un restaurant privatisé ou da
 
 ## Ce que comprend la formule Karaoké 974
 
-Pour 470 € HT tout compris, soit 509,95 € TTC, vous avez un animateur karaoké professionnel, la sonorisation, les micros sans fil, des milliers de titres (séga, maloya, variété française, tubes internationaux, années 80, titres pour enfants), l'affichage des paroles, les lumières d'ambiance, l'installation et le démontage, pour 3 à 4 heures d'animation.
+Pour un tarif tout compris, chiffré sur devis sous 24 h, vous avez un animateur karaoké professionnel, la sonorisation, les micros sans fil, des milliers de titres (séga, maloya, variété française, tubes internationaux, années 80, titres pour enfants), l'affichage des paroles, les lumières d'ambiance, l'installation et le démontage, pour 3 à 4 heures d'animation.
 
 Karaoké 974 est porté par Pull Up Événements : marque créée en 2017, société depuis 2022, plus de 1 000 événements organisés à La Réunion et une note de 4,9/5 sur Google. Pour réserver, appelez Ketsia au 06 93 49 19 02 : vous recevez votre devis sous 24 h.
 

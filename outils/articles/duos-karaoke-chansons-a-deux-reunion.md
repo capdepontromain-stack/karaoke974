@@ -51,7 +51,7 @@ Pour les titres péi à prévoir, notre article sur [les chansons karaoké péi 
 
 Choisissez une chanson que les deux connaissent vraiment, pas seulement le refrain. Mettez-vous d'accord sur qui chante quoi avant de monter : l'affichage des paroles aide, mais deux personnes qui démarrent le même couplet, c'est la cacophonie (et le fou rire). Regardez-vous plutôt que l'écran sur le refrain, le public adore. Enfin, laissez l'animateur gérer le volume des deux micros : une voix forte et une voix douce, ça se règle en direct.
 
-Notre formule comprend l'animateur, la sono, les micros sans fil, l'affichage des paroles, les lumières, l'installation et le démontage, pour 470 € HT tout compris (soit 509,95 € TTC), sur 3 à 4 heures, partout sur l'île. Pull Up Événements, marque créée en 2017 et société depuis 2022, compte plus de 1 000 événements et une note de 4,9/5 sur Google. Pour réserver, appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re : devis sous 24 h.
+Notre formule comprend l'animateur, la sono, les micros sans fil, l'affichage des paroles, les lumières, l'installation et le démontage, pour un tarif tout compris, chiffré sur devis sous 24 h, sur 3 à 4 heures, partout sur l'île. Pull Up Événements, marque créée en 2017 et société depuis 2022, compte plus de 1 000 événements et une note de 4,9/5 sur Google. Pour réserver, appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re : devis sous 24 h.
 
 ## Questions fréquentes
 

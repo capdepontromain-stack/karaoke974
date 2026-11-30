@@ -23,7 +23,7 @@ Le premier paragraphe commence par « **En bref.** » : il devient l'encadré re
 Une section « ## Questions fréquentes » avec des paragraphes « **Question ?** Réponse. » produit un schéma FAQPage.
 
 Règles vérifiées avant écriture : pas de tiret cadratin ni demi-cadratin, meta <= 158, titre <= 70, slug unique,
-image existante, « En bref. » en tête, aucun montant en euros autre que 470 € HT / 509,95 € TTC.
+image existante, « En bref. » en tête, aucun montant en euros (le karaoké n'est pas au baromètre 2026 : prix sur devis uniquement, règle du 30/11/2026).
 """
 import json, re, sys, subprocess, datetime, os, time, urllib.request
 from html import escape
@@ -109,7 +109,7 @@ def verifier(meta, corps, registre, slug_existant_ok=False):
     if not corps.strip().startswith('**En bref.**'): erreurs.append('le corps doit commencer par « **En bref.** »')
     for m in re.finditer(r'(\d[\d\s]*(?:,\d+)?)\s?€', corps):
         montant = m.group(1).replace(' ', '')
-        if montant not in ('470', '509,95'): erreurs.append('montant en euros non autorisé : ' + m.group(0))
+        if True: erreurs.append('montant en euros non autorisé : ' + m.group(0))
     mots = len(re.sub(r'[#*\[\]()]', ' ', corps).split())
     if mots < 550: erreurs.append('article trop court : %d mots (minimum 550)' % mots)
     if erreurs: sys.exit('REFUSÉ : ' + ' ; '.join(erreurs))
@@ -122,8 +122,8 @@ def generer_article(meta, corps):
     t, d, slug, img = meta['titre'], meta['description'], meta['slug'], meta['image']
     body = f'''<section class="hero-int"><div class="bg">{G.IMG(img, meta['alt'], pre, lazy=False)}</div><div class="wrap in"><p class="fil"><a href="{pre}./">Karaoké 974</a> › <a href="{pre}blog/">Blog</a></p><h1>{escape(t)}</h1><p class="lead">{escape(d)}</p><p class="fil">Publié le {date_fr(meta['date'])} · {max(2, mots // 220)} min de lecture</p></div></section>
 <article><section><div class="wrap prose">{html_corps}
-<div class="auteur"><div class="av">PU</div><div><b>À propos de l'auteur</b><br>Article rédigé par l'équipe de <a href="https://pullup.re/">Pull Up Événements, la grande agence événementielle de La Réunion</a> : plus de 500 événements depuis 2017, {G.NOTE}/5 sur Google ({G.NB} avis). Karaoké 974 est son service karaoké, géré par Ketsia.</div></div>
-<div class="cta-fin"><h2>Une soirée karaoké à organiser ?</h2><p>470 € HT tout compris (509,95 € TTC), animateur et matériel, partout à La Réunion. Ketsia vous répond sous 24 h au {G.TEL}.</p><a class="btn jaune" href="#devis">Demander un devis</a></div></div></section></article>
+<div class="auteur"><div class="av">PU</div><div><b>À propos de l'auteur</b><br>Article rédigé par l'équipe de <a href="https://pullup.re/">Pull Up Événements, la grande agence événementielle de La Réunion</a> : plus de 1 000 événements depuis 2017, {G.NOTE}/5 sur Google ({G.NB} avis). Karaoké 974 est son service karaoké, géré par Ketsia.</div></div>
+<div class="cta-fin"><h2>Une soirée karaoké à organiser ?</h2><p>Tout compris, animateur et matériel, partout à La Réunion. Ketsia vous répond sous 24 h au {G.TEL}.</p><a class="btn jaune" href="#devis">Demander un devis</a></div></div></section></article>
 {G.devis_block(pre)}{G.eco_block(pre)}'''
     ld = [{"@context":"https://schema.org","@type":"BlogPosting","headline":t,"description":d,"image":G.DOM+"/images/"+img,"datePublished":meta['date'],"dateModified":meta['date'],"author":{"@type":"Organization","name":"Pull Up Événements","url":"https://pullup.re/"},"publisher":{"@id":G.DOM+"/#organization"},"mainEntityOfPage":G.DOM+"/blog/"+slug+"/","wordCount":mots,"inLanguage":"fr"},
           {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Karaoké 974","item":G.DOM+"/"},{"@type":"ListItem","position":2,"name":"Blog","item":G.DOM+"/blog/"},{"@type":"ListItem","position":3,"name":t,"item":G.DOM+"/blog/"+slug+"/"}]}]

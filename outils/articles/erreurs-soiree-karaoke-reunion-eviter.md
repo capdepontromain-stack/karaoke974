@@ -42,7 +42,7 @@ Une rallonge improvisée qui saute en plein refrain, ou une averse qui arrive su
 
 ## Une formule pensée pour éviter ces erreurs
 
-La formule Karaoké 974 coûte **470 € HT tout compris, soit 509,95 € TTC**, pour 3 à 4 heures, partout sur l'île : animateur karaoké professionnel, sonorisation, micros sans fil, catalogue de milliers de titres (séga, maloya, variété, tubes internationaux, chansons pour enfants), affichage des paroles, lumières, installation et démontage. Elle convient aussi bien à un [anniversaire](https://karaoke974.re/karaoke-anniversaire-reunion/) qu'à une [soirée d'entreprise](https://karaoke974.re/karaoke-entreprise-reunion/).
+La formule Karaoké 974 se chiffre tout compris sur devis sous 24 h, pour 3 à 4 heures, partout sur l'île : animateur karaoké professionnel, sonorisation, micros sans fil, catalogue de milliers de titres (séga, maloya, variété, tubes internationaux, chansons pour enfants), affichage des paroles, lumières, installation et démontage. Elle convient aussi bien à un [anniversaire](https://karaoke974.re/karaoke-anniversaire-reunion/) qu'à une [soirée d'entreprise](https://karaoke974.re/karaoke-entreprise-reunion/).
 
 Pour réserver, appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re : devis sous 24 h. Pull Up Événements, marque créée en 2017 et société depuis 2022, a réalisé plus de 1 000 événements et affiche 4,9/5 sur Google.
 

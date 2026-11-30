@@ -36,7 +36,7 @@ Le salon reste la solution la plus discrète, surtout en immeuble ou en maison m
 
 Le gros avantage d'un karaoké avec animateur par rapport à une enceinte louée et une playlist en ligne, c'est que quelqu'un tient le volume toute la soirée. L'animateur annonce lui-même la fin, lance les derniers titres qui rassemblent tout le monde, puis coupe la sono à l'heure convenue avec vous. Le démontage se fait ensuite sans bruit.
 
-La formule Karaoké 974 comprend l'animateur, la sonorisation, les micros sans fil, l'affichage des paroles, les lumières, un catalogue de milliers de titres (séga, maloya, variété française, tubes internationaux, années 80, titres pour enfants), l'installation et le démontage, pour 470 € HT tout compris, soit 509,95 € TTC, sur 3 à 4 heures, partout sur l'île. Ketsia vous répond au 06 93 49 19 02 ou sur contact@pullup.re, devis sous 24 h.
+La formule Karaoké 974 comprend l'animateur, la sonorisation, les micros sans fil, l'affichage des paroles, les lumières, un catalogue de milliers de titres (séga, maloya, variété française, tubes internationaux, années 80, titres pour enfants), l'installation et le démontage, pour un tarif tout compris, chiffré sur devis sous 24 h, sur 3 à 4 heures, partout sur l'île. Ketsia vous répond au 06 93 49 19 02 ou sur contact@pullup.re, devis sous 24 h.
 
 ## Questions fréquentes
 

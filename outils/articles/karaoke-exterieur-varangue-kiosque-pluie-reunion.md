@@ -47,7 +47,7 @@ Avec ces réponses, une averse devient un détail : on rapproche les chaises, on
 
 ## Ce que comprend la formule Karaoké 974
 
-L'animateur arrive avec tout le matériel : sonorisation, micros sans fil, affichage des paroles, lumières, et un catalogue de milliers de titres (séga, maloya, variété française, tubes internationaux, années 80, titres pour enfants). Il s'occupe de l'installation, de l'animation pendant 3 à 4 heures, puis du démontage. Le tout pour 470 € HT tout compris, soit 509,95 € TTC, partout sur l'île.
+L'animateur arrive avec tout le matériel : sonorisation, micros sans fil, affichage des paroles, lumières, et un catalogue de milliers de titres (séga, maloya, variété française, tubes internationaux, années 80, titres pour enfants). Il s'occupe de l'installation, de l'animation pendant 3 à 4 heures, puis du démontage. Le tout sur un seul devis, envoyé sous 24 h, partout sur l'île.
 
 Pour une fête associative ou une manifestation de quartier en plein air, voyez aussi notre page [karaoké pour associations et mairies](https://karaoke974.re/karaoke-association-mairie-reunion/). Ketsia vous répond au 06 93 49 19 02 ou sur contact@pullup.re, avec un devis sous 24 h.
 

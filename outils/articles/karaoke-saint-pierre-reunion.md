@@ -6,7 +6,7 @@ date: 2026-10-26
 image: micro-scene-bleue-karaoke-anniversaire-974.jpg
 alt: Micro sur une scène éclairée en bleu pour un karaoké d'anniversaire à Saint-Pierre
 ---
-**En bref.** À Saint-Pierre, faire un karaoké ne veut pas forcément dire réserver une box ou attendre son tour dans un bar du front de mer. Avec Karaoké 974, le service karaoké de Pull Up Événements, c'est l'animateur qui vient chez vous, au bureau ou dans la salle de votre choix, avec la sonorisation, les micros sans fil, l'affichage des paroles et les lumières. Vos invités sont les seuls à chanter, la playlist suit votre public, et vous n'avez rien à installer ni à ranger. La formule complète est à 470 € HT tout compris, pour 3 à 4 heures d'animation.
+**En bref.** À Saint-Pierre, faire un karaoké ne veut pas forcément dire réserver une box ou attendre son tour dans un bar du front de mer. Avec Karaoké 974, le service karaoké de Pull Up Événements, c'est l'animateur qui vient chez vous, au bureau ou dans la salle de votre choix, avec la sonorisation, les micros sans fil, l'affichage des paroles et les lumières. Vos invités sont les seuls à chanter, la playlist suit votre public, et vous n'avez rien à installer ni à ranger. La formule complète se chiffre tout compris sur devis sous 24 h, pour 3 à 4 heures d'animation.
 
 ## Box, bar ou soirée privée : bien choisir à Saint-Pierre
 
@@ -46,7 +46,7 @@ De novembre à avril, les averses de fin de journée peuvent être brutales, mê
 
 ## Ce que comprend la formule Karaoké 974
 
-Pour 470 € HT tout compris, soit 509,95 € TTC, vous avez un animateur karaoké professionnel, la sonorisation, les micros sans fil, des milliers de titres, l'affichage des paroles, les lumières d'ambiance, l'installation et le démontage, pour 3 à 4 heures d'animation.
+Pour un tarif tout compris, chiffré sur devis sous 24 h, vous avez un animateur karaoké professionnel, la sonorisation, les micros sans fil, des milliers de titres, l'affichage des paroles, les lumières d'ambiance, l'installation et le démontage, pour 3 à 4 heures d'animation.
 
 Karaoké 974 est porté par Pull Up Événements, agence basée au Tampon, à quelques minutes de Saint-Pierre : marque créée en 2017, société depuis 2022, plus de 1 000 événements organisés à La Réunion et une note de 4,9/5 sur Google. Pour réserver, appelez Ketsia au 06 93 49 19 02 : vous recevez votre devis sous 24 h.
 
