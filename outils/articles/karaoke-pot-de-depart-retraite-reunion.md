@@ -1,6 +1,6 @@
 ---
 titre: Karaoké pot de départ ou retraite à La Réunion : la chanson surprise
-description: Karaoké pour un pot de départ ou un départ en retraite à La Réunion : la chanson surprise des collègues, le déroulé, la playlist. Devis en 24 h.
+description: Karaoké pour un pot de départ ou un départ en retraite à La Réunion : la chanson surprise des collègues, le déroulé, la playlist. Devis sous 24 h.
 slug: karaoke-pot-de-depart-retraite-reunion
 date: 2026-11-02
 image: micro-pied-fond-orange-soiree-karaoke.jpg
@@ -43,7 +43,7 @@ L'animateur installe tout avant l'arrivée des invités et démonte à la fin : 
 
 ## Combien ça coûte et comment réserver
 
-La formule Karaoké 974 se chiffre tout compris sur devis sous 24 h, pour 3 à 4 heures : animateur, sonorisation, micros sans fil, affichage des paroles, lumières, installation et démontage, partout sur l'île, de Saint-Denis à Saint-Pierre, de Saint-Paul à Saint-André.
+La formule Karaoké 974 est à 470 € HT tout compris, soit 509,95 € TTC, pour 3 à 4 heures : animateur, sonorisation, micros sans fil, affichage des paroles, lumières, installation et démontage, partout sur l'île, de Saint-Denis à Saint-Pierre, de Saint-Paul à Saint-André.
 
 Pour réserver, appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re : nous répondons avec un devis sous 24 h. Pull Up Événements, marque créée en 2017 et société depuis 2022, a réalisé plus de 1 000 événements à La Réunion et affiche une note de 4,9/5 sur Google.
 

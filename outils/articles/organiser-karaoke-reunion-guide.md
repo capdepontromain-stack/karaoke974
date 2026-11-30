@@ -6,7 +6,7 @@ date: 2026-10-24
 image: micro-sans-fil-soiree-entreprise-karaoke-974.jpg
 alt: Micro sans fil tendu vers le public lors d'une soirée karaoké à La Réunion
 ---
-**En bref.** Pour organiser un karaoké à La Réunion, il faut quatre choses : un lieu avec une prise électrique et un mur pour l'écran, une sonorisation avec au moins deux micros sans fil, un catalogue de titres où le séga et la variété française se côtoient, et surtout une personne qui anime. Le plus simple est de faire venir une formule complète : Karaoké 974, le service karaoké de Pull Up Événements, livre l'animateur, la sono, les micros, l'écran et les lumières pour un tarif tout compris, chiffré sur devis sous 24 h sur 3 à 4 heures, partout sur l'île. Ce guide détaille chaque étape, que vous le fassiez vous-même ou avec nous. Pour aller plus vite, voyez notre [animation karaoké à La Réunion](https://karaoke974.re/) clé en main.
+**En bref.** Pour organiser un karaoké à La Réunion, il faut quatre choses : un lieu avec une prise électrique et un mur pour l'écran, une sonorisation avec au moins deux micros sans fil, un catalogue de titres où le séga et la variété française se côtoient, et surtout une personne qui anime. Le plus simple est de faire venir une formule complète : Karaoké 974, le service karaoké de Pull Up Événements, livre l'animateur, la sono, les micros, l'écran et les lumières pour 470 € HT tout compris sur 3 à 4 heures, partout sur l'île. Ce guide détaille chaque étape, que vous le fassiez vous-même ou avec nous. Pour aller plus vite, voyez notre [animation karaoké à La Réunion](https://karaoke974.re/) clé en main.
 
 ## Étape 1 : choisir le lieu et le moment
 
@@ -32,7 +32,7 @@ Chez [Karaoké 974](https://karaoke974.re/), l'animateur est compris dans la for
 
 ## Étape 5 : le budget
 
-Le prix d'un karaoké à La Réunion va de la location de matériel seule, quelques dizaines d'euros la journée mais tout à faire soi-même, à la formule complète avec animateur. Notre formule se chiffre tout compris sur devis sous 24 h pour 3 à 4 heures : animateur, sonorisation, micros sans fil, catalogue, affichage des paroles, lumières, installation et démontage. Les entreprises reçoivent un devis et une facture, les mairies et associations règlent après la prestation. Le détail des prix du marché est dans [combien coûte une soirée karaoké à La Réunion](https://karaoke974.re/blog/combien-coute-soiree-karaoke-reunion/).
+Le prix d'un karaoké à La Réunion va de la location de matériel seule, quelques dizaines d'euros la journée mais tout à faire soi-même, à la formule complète avec animateur. Notre formule est à 470 € HT tout compris pour 3 à 4 heures, soit 509,95 € TTC : animateur, sonorisation, micros sans fil, catalogue, affichage des paroles, lumières, installation et démontage. Les entreprises reçoivent un devis et une facture, les mairies et associations règlent après la prestation. Le détail des prix du marché est dans [combien coûte une soirée karaoké à La Réunion](https://karaoke974.re/blog/combien-coute-soiree-karaoke-reunion/).
 
 ## Étape 6 : le jour J
 

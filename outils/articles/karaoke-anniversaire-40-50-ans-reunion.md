@@ -1,6 +1,6 @@
 ---
 titre: Karaoké anniversaire 40 ou 50 ans à La Réunion : la playlist jeunesse
-description: Karaoké pour un anniversaire de 40 ou 50 ans à La Réunion : la playlist des années de jeunesse, le déroulé, les surprises. Tout compris, devis en 24 h.
+description: Karaoké pour un anniversaire de 40 ou 50 ans à La Réunion : la playlist des années de jeunesse, le déroulé, les surprises. Tout compris, devis sous 24 h.
 slug: karaoke-anniversaire-40-50-ans-reunion
 date: 2026-11-04
 image: micro-vintage-violet-karaoke-974.jpg
@@ -43,7 +43,7 @@ Quelques idées que nous voyons souvent marcher lors des 40 et 50 ans :
 
 Prévoyez un espace d'environ 3 mètres sur 2 pour l'animateur et son matériel, une prise électrique à proximité et un abri si la soirée se passe dehors : en saison des pluies, de novembre à avril, une averse arrive vite, même sur la côte. Pensez aussi aux voisins, surtout en lotissement : prévenir à l'avance et fixer une heure de fin raisonnable évite bien des tensions. Pour les règles de bruit, renseignez-vous auprès de votre mairie.
 
-Notre formule se chiffre tout compris sur devis sous 24 h, pour 3 à 4 heures : animateur, sonorisation, micros sans fil, catalogue, affichage des paroles, lumières, installation et démontage, partout sur l'île, du Nord à [Saint-Pierre et le Sud](https://karaoke974.re/karaoke-sud-saint-pierre/). Pour réserver, appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re : devis sous 24 h.
+Notre formule est à 470 € HT tout compris, soit 509,95 € TTC, pour 3 à 4 heures : animateur, sonorisation, micros sans fil, catalogue, affichage des paroles, lumières, installation et démontage, partout sur l'île, du Nord à [Saint-Pierre et le Sud](https://karaoke974.re/karaoke-sud-saint-pierre/). Pour réserver, appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re : devis sous 24 h.
 
 ## Questions fréquentes
 

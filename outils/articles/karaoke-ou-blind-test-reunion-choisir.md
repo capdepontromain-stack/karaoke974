@@ -45,7 +45,7 @@ Cette formule rassure les timides, qui ont déjà joué avant de chanter, et rav
 
 ## Ce que comprend notre formule
 
-Notre formule karaoké, c'est un tarif tout compris, chiffré sur devis sous 24 h pour 3 à 4 heures : l'animateur, la sonorisation, les micros sans fil, des milliers de titres (séga, maloya, variété française, tubes internationaux, chansons pour enfants), l'affichage des paroles, les lumières, l'installation et le démontage, partout sur l'île. Si vous voulez ajouter des manches de blind test, dites-le simplement à Ketsia au moment de la demande : elle vous dira comment l'intégrer à votre soirée. Appelez-la au 06 93 49 19 02 ou écrivez à contact@pullup.re, devis sous 24 h.
+Notre formule karaoké, c'est 470 € HT tout compris (soit 509,95 € TTC) pour 3 à 4 heures : l'animateur, la sonorisation, les micros sans fil, des milliers de titres (séga, maloya, variété française, tubes internationaux, chansons pour enfants), l'affichage des paroles, les lumières, l'installation et le démontage, partout sur l'île. Si vous voulez ajouter des manches de blind test, dites-le simplement à Ketsia au moment de la demande : elle vous dira comment l'intégrer à votre soirée. Appelez-la au 06 93 49 19 02 ou écrivez à contact@pullup.re, devis sous 24 h.
 
 ## Questions fréquentes
 

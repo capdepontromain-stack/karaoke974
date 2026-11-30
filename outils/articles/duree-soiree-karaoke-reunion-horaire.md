@@ -45,6 +45,6 @@ Quelques réflexes aident à garder la salle jusqu'au bout.
 
 **Faut-il commencer le karaoké avant ou après le repas ?** Après le plat principal en général : les invités sont installés, détendus, et le micro devient un jeu plutôt qu'une épreuve. Pour un public avec beaucoup d'enfants, un début plus tôt peut mieux convenir.
 
-**Que comprend le tarif pour une soirée de 3 à 4 heures ?** Notre prestation se chiffre tout compris sur devis sous 24 h : animateur professionnel, sonorisation, micros sans fil, catalogue de milliers de titres, paroles à l'écran, lumières, installation et démontage.
+**Que comprend le tarif pour une soirée de 3 à 4 heures ?** Notre prestation est à 470 € HT tout compris (509,95 € TTC) : animateur professionnel, sonorisation, micros sans fil, catalogue de milliers de titres, paroles à l'écran, lumières, installation et démontage.
 
 **Comment réserver ?** Appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re : devis sous 24 h, partout sur l'île.

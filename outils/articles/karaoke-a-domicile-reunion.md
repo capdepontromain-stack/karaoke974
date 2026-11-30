@@ -1,12 +1,12 @@
 ---
 titre: Karaoké à domicile à La Réunion : comment ça se passe
-description: Karaoké à domicile à La Réunion : un animateur vient chez vous avec sono, micros et écran. Installation, place, voisinage, durée, prix. Devis en 24 h.
+description: Karaoké à domicile à La Réunion : un animateur vient chez vous avec sono, micros et écran. Installation, place, voisinage, durée, prix. Devis sous 24 h.
 slug: karaoke-a-domicile-reunion
 date: 2026-10-24
 image: micro-vintage-lumieres-soiree-karaoke-reunion.jpg
 alt: Micro vintage et guirlandes lumineuses pour un karaoké à domicile
 ---
-**En bref.** Un karaoké à domicile à La Réunion, c'est un animateur qui arrive chez vous une heure avant les invités avec la sonorisation, deux micros sans fil, l'affichage des paroles et des lumières d'ambiance, qui installe sous la varangue, dans le salon ou sous le kiosque, anime 3 à 4 heures et repart avec tout son matériel. Il vous faut une prise électrique, un mur ou un espace pour l'écran et des voisins prévenus. Karaoké 974 propose cette formule complète pour un tarif tout compris, chiffré sur devis sous 24 h, partout sur l'île, de Saint-Denis à Saint-Joseph.
+**En bref.** Un karaoké à domicile à La Réunion, c'est un animateur qui arrive chez vous une heure avant les invités avec la sonorisation, deux micros sans fil, l'affichage des paroles et des lumières d'ambiance, qui installe sous la varangue, dans le salon ou sous le kiosque, anime 3 à 4 heures et repart avec tout son matériel. Il vous faut une prise électrique, un mur ou un espace pour l'écran et des voisins prévenus. Karaoké 974 propose cette formule complète pour 470 € HT tout compris, partout sur l'île, de Saint-Denis à Saint-Joseph.
 
 ## Pourquoi le karaoké à domicile marche si bien ici
 
@@ -36,7 +36,7 @@ Pour une soirée à la maison, nous préparons un mélange qui traverse les gén
 
 ## Le prix d'un karaoké à domicile
 
-La formule complète se chiffre tout compris sur devis sous 24 h, pour 3 à 4 heures d'animation : animateur, sonorisation, micros sans fil, catalogue de titres, affichage des paroles, lumières, installation et démontage. Le déplacement est précisé sur le devis selon votre commune. Pour une durée plus longue ou un deuxième animateur, nous chiffrons en 24 h. Pour situer ce prix face aux autres solutions, lisez [combien coûte une soirée karaoké à La Réunion](https://karaoke974.re/blog/combien-coute-soiree-karaoke-reunion/).
+La formule complète est à 470 € HT tout compris, soit 509,95 € TTC, pour 3 à 4 heures d'animation : animateur, sonorisation, micros sans fil, catalogue de titres, affichage des paroles, lumières, installation et démontage. Le déplacement est précisé sur le devis selon votre commune. Pour une durée plus longue ou un deuxième animateur, nous chiffrons en 24 h. Pour situer ce prix face aux autres solutions, lisez [combien coûte une soirée karaoké à La Réunion](https://karaoke974.re/blog/combien-coute-soiree-karaoke-reunion/).
 
 ## Questions fréquentes
 

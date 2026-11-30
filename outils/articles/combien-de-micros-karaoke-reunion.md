@@ -48,7 +48,7 @@ C'est tout le travail de l'animateur, que nous détaillons dans l'article sur le
 
 ## Ce que comprend notre formule
 
-Chez Karaoké 974, la formule standard comprend l'animateur, la sonorisation adaptée à la salle, deux micros sans fil, des milliers de titres (séga, maloya, variété française, tubes internationaux, chansons pour enfants), l'affichage des paroles, les lumières, l'installation et le démontage, pour un tarif tout compris, chiffré sur devis sous 24 h, sur 3 à 4 heures, partout sur l'île. Si votre soirée demande un micro de plus (battle, chorale, grande salle), signalez-le au moment du devis.
+Chez Karaoké 974, la formule standard comprend l'animateur, la sonorisation adaptée à la salle, deux micros sans fil, des milliers de titres (séga, maloya, variété française, tubes internationaux, chansons pour enfants), l'affichage des paroles, les lumières, l'installation et le démontage, pour 470 € HT tout compris, soit 509,95 € TTC, sur 3 à 4 heures, partout sur l'île. Si votre soirée demande un micro de plus (battle, chorale, grande salle), signalez-le au moment du devis.
 
 Que vous soyez à Saint-Denis, au Tampon ou à Saint-Paul, en [entreprise](https://karaoke974.re/karaoke-entreprise-reunion/) ou pour un [anniversaire](https://karaoke974.re/karaoke-anniversaire-reunion/), appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re : devis sous 24 h. Pull Up Événements, marque créée en 2017, société depuis 2022, plus de 1 000 événements réalisés et 4,9/5 sur Google.
 

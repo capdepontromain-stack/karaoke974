@@ -1,6 +1,6 @@
 ---
 titre: Karaoké de mariage à La Réunion : le soir, le lendemain ou avec le DJ
-description: Karaoké de mariage à La Réunion : le soir des noces, au repas du lendemain ou en relais du DJ. Déroulé, playlist, chanson des mariés. Devis en 24 h.
+description: Karaoké de mariage à La Réunion : le soir des noces, au repas du lendemain ou en relais du DJ. Déroulé, playlist, chanson des mariés. Devis sous 24 h.
 slug: karaoke-mariage-reunion-soir-lendemain-dj
 date: 2026-11-05
 image: micro-chrome-fond-bleu-karaoke-mariage-reunion.jpg
@@ -45,7 +45,7 @@ L'animateur a des milliers de titres, mais envoyez-lui vos envies quelques jours
 
 ## Prix et réservation
 
-La formule Karaoké 974 se chiffre tout compris sur devis sous 24 h, pour 3 à 4 heures d'animation : animateur, sonorisation, micros sans fil, paroles à l'écran, lumières, installation et démontage. Nous intervenons partout sur l'île, de Saint-Denis à Saint-Pierre en passant par l'Ouest et l'Est. Les samedis de mariage partent vite, surtout entre mai et décembre : réservez dès que la date et le lieu sont fixés. Appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re, vous recevez votre devis sous 24 h.
+La formule Karaoké 974 coûte 470 € HT tout compris, soit 509,95 € TTC, pour 3 à 4 heures d'animation : animateur, sonorisation, micros sans fil, paroles à l'écran, lumières, installation et démontage. Nous intervenons partout sur l'île, de Saint-Denis à Saint-Pierre en passant par l'Ouest et l'Est. Les samedis de mariage partent vite, surtout entre mai et décembre : réservez dès que la date et le lieu sont fixés. Appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re, vous recevez votre devis sous 24 h.
 
 Pull Up Événements, marque créée en 2017, société depuis 2022, a réalisé plus de 1 000 événements et affiche 4,9/5 sur Google.
 

@@ -47,7 +47,7 @@ Nous évitons d'enchaîner trois ballades à la suite : la salle s'endort. Nous 
 
 Cette playlist est notre base pour un [anniversaire de 40 ou 50 ans](https://karaoke974.re/karaoke-anniversaire-reunion/), une soirée entre collègues pour la fin d'année (voir notre page [karaoké entreprise](https://karaoke974.re/karaoke-entreprise-reunion/)), un pot de départ ou un repas de famille sous la varangue. En décembre, entre deux pluies, c'est aussi la bande-son idéale d'un Nouvel An à la maison, de Saint-Denis à Saint-Pierre.
 
-Avant la soirée, nous vous demandons quelques titres que vous aimez, et notre animateur ajuste en direct selon la salle. La formule Karaoké 974 comprend l'animateur, la sono, les micros sans fil, l'affichage des paroles, les lumières, l'installation et le démontage, pour un tarif tout compris, chiffré sur devis sous 24 h sur 3 à 4 heures, partout sur l'île. Pour réserver, appelez Ketsia au 06 93 49 19 02 : devis sous 24 h.
+Avant la soirée, nous vous demandons quelques titres que vous aimez, et notre animateur ajuste en direct selon la salle. La formule Karaoké 974 comprend l'animateur, la sono, les micros sans fil, l'affichage des paroles, les lumières, l'installation et le démontage, pour 470 € HT tout compris (509,95 € TTC) sur 3 à 4 heures, partout sur l'île. Pour réserver, appelez Ketsia au 06 93 49 19 02 : devis sous 24 h.
 
 ## Questions fréquentes
 
@@ -57,4 +57,4 @@ Avant la soirée, nous vous demandons quelques titres que vous aimez, et notre a
 
 **Mélangez-vous variété française et séga dans la même soirée ?** Oui, c'est même notre façon de faire à La Réunion : un séga, un tube français, un duo, un maloya, pour que toutes les générations trouvent leur moment.
 
-**Combien coûte une soirée karaoké années 80 et 90 ?** La même formule que toutes nos soirées, tout compris et chiffrée sur devis sous 24 h, pour 3 à 4 heures d'animation avec l'animateur, le son, les micros et les paroles.
+**Combien coûte une soirée karaoké années 80 et 90 ?** Le même prix que toutes nos soirées : 470 € HT tout compris, soit 509,95 € TTC, pour 3 à 4 heures d'animation avec l'animateur, le son, les micros et les paroles.

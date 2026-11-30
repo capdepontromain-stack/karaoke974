@@ -47,7 +47,7 @@ En extérieur, pendant la saison des pluies, nous plaçons toujours le matériel
 
 ## Ce qui est compris dans la formule
 
-La formule Karaoké 974 se chiffre tout compris sur devis sous 24 h, pour 3 à 4 heures, partout sur l'île : animateur karaoké professionnel, sonorisation, micros sans fil, catalogue de milliers de titres (séga, maloya, variété française, tubes internationaux, chansons pour enfants), affichage des paroles sur écran ou vidéoprojecteur selon le lieu, lumières d'ambiance, installation et démontage. L'animateur arrive avant les invités pour régler l'image et tester la lisibilité depuis le fond de la salle.
+La formule Karaoké 974 est à **470 € HT tout compris, soit 509,95 € TTC**, pour 3 à 4 heures, partout sur l'île : animateur karaoké professionnel, sonorisation, micros sans fil, catalogue de milliers de titres (séga, maloya, variété française, tubes internationaux, chansons pour enfants), affichage des paroles sur écran ou vidéoprojecteur selon le lieu, lumières d'ambiance, installation et démontage. L'animateur arrive avant les invités pour régler l'image et tester la lisibilité depuis le fond de la salle.
 
 De votre côté, prévoyez simplement une prise électrique proche et, si possible, un mur ou un espace libre pour l'affichage. Pour réserver, appelez Ketsia au 06 93 49 19 02 : devis sous 24 h. Pull Up Événements, marque créée en 2017 et société depuis 2022, a réalisé plus de 1 000 événements et affiche 4,9/5 sur Google.
 

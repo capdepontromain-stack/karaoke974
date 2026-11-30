@@ -1,6 +1,6 @@
 ---
 titre: Karaoké dans un bar ou un restaurant à La Réunion : la soirée du jeudi
-description: Karaoké pour un bar ou un restaurant à La Réunion : une soirée régulière qui remplit un jeudi, avec animateur, sono, micros et paroles. Devis en 24 h.
+description: Karaoké pour un bar ou un restaurant à La Réunion : une soirée régulière qui remplit un jeudi, avec animateur, sono, micros et paroles. Devis sous 24 h.
 slug: karaoke-bar-restaurant-reunion
 date: 2026-11-07
 image: bar-neon-karaoke-prive-ambiance-974.jpg
@@ -43,7 +43,7 @@ Avant la première date, quelques questions pratiques :
 
 ## Le budget et la réservation
 
-La formule Karaoké 974 est la même pour un bar que pour une fête privée : un tarif tout compris, chiffré sur devis sous 24 h, pour 3 à 4 heures avec l'animateur, la sono, les micros sans fil, l'affichage des paroles, les lumières, l'installation et le démontage, partout sur l'île, de Saint-Denis à Saint-Pierre. Nous établissons un devis puis une facture au nom de l'établissement.
+La formule Karaoké 974 est la même pour un bar que pour une fête privée : 470 € HT tout compris, soit 509,95 € TTC, pour 3 à 4 heures avec l'animateur, la sono, les micros sans fil, l'affichage des paroles, les lumières, l'installation et le démontage, partout sur l'île, de Saint-Denis à Saint-Pierre. Nous établissons un devis puis une facture au nom de l'établissement.
 
 Pour bloquer vos dates, appelez Ketsia au 06 93 49 19 02 ou écrivez à contact@pullup.re. Si vous organisez aussi des soirées privées pour des entreprises dans votre salle, notre page [karaoké entreprise](https://karaoke974.re/karaoke-entreprise-reunion/) présente la formule pour vos clients professionnels.
 

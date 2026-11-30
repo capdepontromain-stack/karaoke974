@@ -39,7 +39,7 @@ Un établissement qui diffuse de la musique a en général déjà un contrat ave
 
 En général, c'est l'organisateur de l'événement qui fait la déclaration : l'entreprise, l'association, la mairie ou le gérant du bar. L'animateur karaoké, lui, apporte le matériel, le catalogue et l'ambiance.
 
-De notre côté, nous pouvons vous aider à remplir le formulaire : la date, le lieu, la durée de l'animation, le nombre de personnes attendues, tout ce que nous connaissons déjà de votre soirée. Notre formule reste la même pour tous : un tarif tout compris, chiffré sur devis sous 24 h, pour 3 à 4 heures avec l'animateur, la sonorisation, les micros sans fil, des milliers de titres, l'affichage des paroles, les lumières, l'installation et le démontage, partout sur l'île. Ketsia vous répond au 06 93 49 19 02 et vous envoie un devis sous 24 h.
+De notre côté, nous pouvons vous aider à remplir le formulaire : la date, le lieu, la durée de l'animation, le nombre de personnes attendues, tout ce que nous connaissons déjà de votre soirée. Notre formule reste la même pour tous : 470 € HT tout compris, soit 509,95 € TTC, pour 3 à 4 heures avec l'animateur, la sonorisation, les micros sans fil, des milliers de titres, l'affichage des paroles, les lumières, l'installation et le démontage, partout sur l'île. Ketsia vous répond au 06 93 49 19 02 et vous envoie un devis sous 24 h.
 
 ## Les bons réflexes avant la soirée
 
