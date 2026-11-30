@@ -306,9 +306,10 @@ def footer(pre):
     zones = ' · '.join(f'<a href="{pre}{z}/">Karaoké {n}</a>' for z,n,_,_ in ZONES)
     formats = ' · '.join(f'<a href="{pre}{s}/">{t}</a>' for s,_,t,_ in FORMATS[:4])
     return f'''<footer><div class="wrap"><p class="fbig">Karaoké 974</p>
-<p>Le service karaoké de <a href="https://pullup.re/">Pull Up Événements, la grande agence événementielle de La Réunion</a>. Marque créée en 2017, société depuis 2022 · {NOTE}/5 sur Google · {TEL}.</p>
+<p>Le service karaoké de Pull Up Événements, la grande agence événementielle de La Réunion. Marque créée en 2017, société depuis 2022 · {NOTE}/5 sur Google · {TEL}.</p>
 <p>{formats}</p><p>{zones}</p>
 <p><a href="{pre}blog/">Le blog du karaoké péi</a> · <a href="https://g.page/r/CYZGysYZgL8iEBM">⭐ {NOTE}/5 sur Google</a> · 6 Impasse des Sœurs Brontë, 97430 Le Tampon · <a href="mailto:{MAIL}">{MAIL}</a></p>
+<p class="pu-reseau" style="margin-top:8px">L'écosystème Pull Up Événements : <a href="https://pullup.re/">agence événementielle Réunion</a> · <a href="https://teambuilding974.re/">team building Réunion</a> · <a href="https://seminaire974.re/">séminaire entreprise Réunion</a> · <a href="https://soiree974.re/">soirée entreprise Réunion</a> · <a href="https://arbredenoel974.re/">arbre de Noël entreprise Réunion</a> · <a href="https://animationenfant974.re/anniversaire-enfant-reunion/">animation anniversaire enfant Réunion</a> · <a href="https://hotesse-reunion.re/">agence hôtesses Réunion</a> · <a href="https://productionvideo974.re/">production vidéo entreprise Réunion</a></p>
 <p style="font-size:13px"><a href="{pre}mentions-legales/" style="text-decoration:underline">Mentions légales</a> · <a href="{pre}confidentialite/" style="text-decoration:underline">Politique de confidentialité</a> · Photos d'illustration : Unsplash (licence libre), en attendant les photos de nos soirées.</p>
 <p id="pu-maj" style="font-size:13px;opacity:.8;margin-top:10px">Dernière mise à jour : <time datetime="{TODAY.isoformat()}">{TODAY_FR}</time>.</p></div></footer>
 <div class="barre-mobile"><a class="btn jaune" href="tel:{TELH}">📞 Appeler</a><a class="btn rose" href="{pre}#devis">Devis 24 h</a></div>'''
