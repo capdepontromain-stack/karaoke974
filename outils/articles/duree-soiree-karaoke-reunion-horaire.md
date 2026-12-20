@@ -7,7 +7,7 @@ date: 2026-11-12
 image: micro-vintage-violet-karaoke-974.jpg
 alt: Micro vintage sur fond violet lors d'une soirée karaoké à La Réunion
 ---
-**En bref.** Une soirée karaoké dure en général 3 à 4 heures, et c'est la durée que couvre la prestation de Karaoké 974, le service karaoké de Pull Up Événements. Pour une fête de famille, on démarre souvent en fin d'après-midi, après le repas ou le gouter. Pour une soirée d'entreprise, on lance le karaoké après l'apéritif, quand tout le monde est installé. L'heure de début compte plus que la durée : un karaoké lancé trop tôt tombe dans le vide, un karaoké lancé trop tard fatigue la salle.
+**En bref.** Une soirée karaoké dure en général 3 à 4 heures, et c'est la durée que couvre la prestation de Karaoké 974, le service karaoké de Pull Up Événements. Pour une fête de famille, on démarre souvent en fin d'après-midi, après le repas ou le gouter. Pour une soirée d'entreprise, on lance le karaoké après l'apéritif, quand tout le monde est installé. L'heure de début compte plus que la durée : un karaoké lancé trop tôt tombe dans le vide, un karaoké lancé trop tard fatigue la salle. Avant de réserver, voyez les 10 points à vérifier pour une [animation karaoké à La Réunion](https://karaoke974.re/#avant-de-reserver-karaoke-reunion).
 
 ## Pourquoi 3 à 4 heures est la bonne durée
 

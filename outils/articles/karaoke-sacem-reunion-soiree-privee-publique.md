@@ -7,7 +7,7 @@ date: 2026-11-24
 image: jeux-de-lumiere-sono-karaoke-reunion.jpg
 alt: Jeux de lumière et sono d'une soirée karaoké à La Réunion, avec la question des droits SACEM
 ---
-**En bref.** Pour un karaoké à La Réunion, la question de la SACEM dépend surtout du type de soirée : une fête de famille gratuite à la maison n'est en général pas concernée, alors qu'une soirée ouverte au public (association, bar, fête de quartier) ou organisée par une entreprise fait en général l'objet d'une déclaration. Dans la plupart des cas, c'est l'organisateur de l'événement qui s'en occupe, pas l'animateur. Karaoké 974, le service karaoké de Pull Up Événements, vous donne ici les bons repères, mais seule la SACEM peut confirmer votre situation : un appel ou une simulation sur son site suffit le plus souvent.
+**En bref.** Pour un karaoké à La Réunion, la question de la SACEM dépend surtout du type de soirée : une fête de famille gratuite à la maison n'est en général pas concernée, alors qu'une soirée ouverte au public (association, bar, fête de quartier) ou organisée par une entreprise fait en général l'objet d'une déclaration. Dans la plupart des cas, c'est l'organisateur de l'événement qui s'en occupe, pas l'animateur. Karaoké 974, le service karaoké de Pull Up Événements, vous donne ici les bons repères, mais seule la SACEM peut confirmer votre situation : un appel ou une simulation sur son site suffit le plus souvent. Avant de réserver, voyez les 10 points à vérifier pour une [animation karaoké à La Réunion](https://karaoke974.re/#avant-de-reserver-karaoke-reunion).
 
 ## La SACEM et le karaoké, en deux mots
 
