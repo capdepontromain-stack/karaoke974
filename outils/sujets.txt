@@ -40,7 +40,7 @@ FAIT le 28/11/2026 : erreurs-soiree-karaoke-reunion-eviter
 Les 20 ségas que toute la salle reprend en chœur (ÉCARTÉ le 29/11/2026 : doublon de l'article fixe chansons-karaoke-pei-incontournables)
 FAIT le 29/11/2026 : chansons-karaoke-annees-80-90-francais-reunion
 FAIT le 30/11/2026 : duos-karaoke-chansons-a-deux-reunion
-Karaoké en créole : chanter péi, du maloya au séga moderne
+FAIT le 24/12/2026 : karaoke-creole-reunion-chanter-sega-maloya
 Le karaoké, histoire et succès à La Réunion : des bars de Saint-Denis aux varangues
 FAIT le 01/12/2026 : karaoke-noel-nouvel-an-famille-reunion (sujet « fin d'année » recentré sur Noël, réveillon et Nouvel An en famille, l'angle entreprise étant déjà traité)
 Karaoké de Saint-Valentin : la soirée en couple ou entre amis
@@ -56,7 +56,7 @@ FAIT le 08/12/2026 : karaoke-sainte-marie-sainte-suzanne-reunion
 FAIT le 09/12/2026 : karaoke-bapteme-communion-fete-famille-reunion
 FAIT le 10/12/2026 : karaoke-cse-soiree-salaries-reunion
 FAIT le 11/12/2026 : karaoke-vacances-ete-ados-cousins-reunion
-Priorité 3 : Karaoké en créole : chanter péi, du maloya au séga moderne (angle prononciation et paroles, distinct de l'article fixe chansons péi)
+(doublon du sujet créole ci-dessus, traité le 24/12/2026)
 
 ## Nouveaux sujets proposés le 11/12/2026 (banque sous 5 sujets)
 FAIT le 14/12/2026 : karaoke-saint-joseph-petite-ile-saint-philippe-reunion
@@ -69,3 +69,15 @@ FAIT le 21/12/2026 : karaoke-soiree-etudiante-bde-reunion
 FAIT le 22/12/2026 : karaoke-kermesse-fete-ecole-reunion
 FAIT le 23/12/2026 : karaoke-fete-des-voisins-lotissement-reunion
 Priorité 3 : Karaoké pour le 20 désanm : fêter la liberté en chansons avec une association ou une commune (ton respectueux, angle séga et maloya)
+
+## Nouveaux sujets proposés le 24/12/2026 (banque sous 5 sujets)
+Priorité 1 : Karaoké anniversaire 60 ou 70 ans à La Réunion : la fête des enfants et petits-enfants (distinct de 40/50 ans et des gramounes en club)
+Priorité 1 : Karaoké anniversaire de mariage à La Réunion : noces d'argent, noces d'or (distinct de l'article mariage)
+Priorité 1 : Karaoké anniversaire d'entreprise ou inauguration de locaux à La Réunion
+Priorité 1 : Karaoké dans un gîte ou une villa louée à La Réunion : le week-end entre amis (accord du propriétaire, matériel, voisins)
+Priorité 1 : Karaoké pour un hôtel ou une résidence de vacances à La Réunion : la soirée des clients
+Priorité 1 : Karaoké pour une crémaillère à La Réunion : fêter la nouvelle maison
+Priorité 1 : Karaoké anniversaire enfant 8 à 12 ans à La Réunion : la mini-scène des copains
+Priorité 1 : Concours de karaoké à La Réunion : inscriptions, jury, règlement pour une commune ou une association (distinct de la battle team building)
+Priorité 2 : Réserver un karaoké à La Réunion : combien de temps à l'avance et quelles informations donner
+Priorité 2 : Karaoké pour la Fête de la musique à La Réunion : idée pour un quartier, un bar ou une association (à publier en mai)
