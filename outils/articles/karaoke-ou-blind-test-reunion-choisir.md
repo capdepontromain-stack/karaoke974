@@ -20,7 +20,7 @@ En résumé, le karaoké est un spectacle partagé, le blind test est un jeu col
 
 ## Entre collègues : tout dépend de la culture de l'équipe
 
-Dans une entreprise, la question à se poser est simple : vos collègues ont-ils l'habitude de faire la fête ensemble ? Une équipe soudée, qui se connaît depuis longtemps, se jette sur le micro dès le premier séga. Une équipe récente, ou un groupe qui mélange services et niveaux hiérarchiques, sera plus à l'aise avec un blind test par tables pour briser la glace.
+Dans une entreprise, la question à se poser est simple : vos collègues ont-ils l'habitude de faire la fête ensemble ? Une équipe soudée, qui se connaît depuis longtemps, se jette sur le micro dès le premier séga. Une équipe récente, ou un groupe qui mélange services et niveaux hiérarchiques, sera plus à l'aise avec un blind test par tables pour briser la glace (formats, matériel et prix sur la page [blind test d'entreprise à La Réunion](https://soiree974.re/blog/karaoke-blind-test-soiree-entreprise-reunion/)).
 
 Notre conseil pour une fin d'année ou un séminaire : commencer par une manche de blind test pendant l'apéritif, puis ouvrir le karaoké quand les langues se délient. Pour le cas précis des soirées d'entreprise, lisez aussi notre page [karaoké entreprise](https://karaoke974.re/karaoke-entreprise-reunion/) et notre article sur le [déroulé d'une soirée de fin d'année](https://karaoke974.re/blog/soiree-karaoke-entreprise-fin-annee-reunion/).
 
